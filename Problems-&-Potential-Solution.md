@@ -6,7 +6,7 @@
 3. Info security risk
 4. Continue support problem, hard to support
 5. High cost to maintain, keep the light on. 
-6. User interface, manual tasks-->inefficiency, ineffective
+6. User interface, manual tasks-->inefficiency, ineffectiveness
 7.
 
 **Solutions**
