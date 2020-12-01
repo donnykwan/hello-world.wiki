@@ -23,4 +23,4 @@
 * [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
  
 **Development Space**
-* [Spaceholder](https://en.wikipedia.org/wiki/Agile_software_development)
+* [Placeholder](https://en.wikipedia.org/wiki/Agile_software_development)
