@@ -19,6 +19,6 @@
 * [Risk & Mitigation (External)](https://github.com/donnykwan/hello-world/wiki/Risk-&-Mitigation-(External))
 
 **Knowledge Base Q&A**
-* [Q&A] (https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
+* [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
  
 
