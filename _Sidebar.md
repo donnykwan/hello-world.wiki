@@ -15,7 +15,7 @@
 
 * [Other Useful URLs](https://github.com/donnykwan/hello-world/wiki/Useful-URLs)
 
-**Partner Page**
+**Partner Page (External)**
 * [Risk & Mitigation (External)](https://github.com/donnykwan/hello-world/wiki/Risk-&-Mitigation-(External))
 
 **Knowledge Base Q&A**
