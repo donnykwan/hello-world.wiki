@@ -18,4 +18,4 @@
 
 **Partner Page**
 
-* [Placeholder](https://www.fs.usda.gov/)
+* [Risk & Mitigation (External)](https://github.com/donnykwan/hello-world/wiki/Risk-&-Mitigation-(External))
