@@ -11,7 +11,7 @@
 
 **Solutions**
 1. Eliminate, Simplify, Automate, Modernize
-2. Culture Change: Agile, CI/CD
+2. Culture Change: Agile, Lean, CI/CD
 3. Migration Plan Approach ....modular, agile, CI/CD 
 4. Reduce Risk: System obsolescence, security hack,  high cost for keeping the light operation
 5. Long term support: Easier and low cost
