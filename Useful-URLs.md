@@ -2,6 +2,7 @@
 
 * [D-risking government IT projects – sample questions for Program Sector](https://docs.google.com/document/d/1Q1KBDfg2Q45hASDcKnE6-nWuCposjEr4Nue3GkjE49U/edit#heading=h.dbbme1dhkpl4)
 * [18F De-risking guide](https://derisking-guide.18f.gov/)
+* [Detecting Agile BS](https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF)
 
 **Previous Projects**
 
