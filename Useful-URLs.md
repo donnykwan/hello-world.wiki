@@ -1,3 +1,8 @@
+**PM Ref**
+
+* [D-risking government IT projects – sample questions for Program Sector](https://docs.google.com/document/d/1Q1KBDfg2Q45hASDcKnE6-nWuCposjEr4Nue3GkjE49U/edit#heading=h.dbbme1dhkpl4)
+* [18F De-risking guide](https://derisking-guide.18f.gov/)
+
 **Previous Projects**
 
 * [NRM Technical Stacks](https://drive.google.com/drive/u/0/folders/18jHp-Mkk0unFG1hPuEJ0L7lmYSe8U_FX)
