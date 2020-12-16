@@ -4,12 +4,16 @@
 
 **Product Management**
 
+* [Cloud Computing](https://docs.google.com/presentation/d/1bKcND-R2BTcOiZQH-A0cvgfrCBWph7-Uq-LGlKM1sBs/edit#slide=id.g46c8ba97d9_0_283)
 * [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
-* [Self Assessment](https://docs.google.com/spreadsheets/d/1cjX1j0EGvQ87OOC5PBNHgTGXnwirqm5fIhkc7IscCu8/edit#gid=881067878)
 
 **Technical**
 
-*[Cloud.gov Github](https://github.com/cloud-gov)
+* [Cloud.gov Github](https://github.com/cloud-gov)
+
+**HR**
+
+* [Self Assessment](https://docs.google.com/spreadsheets/d/1cjX1j0EGvQ87OOC5PBNHgTGXnwirqm5fIhkc7IscCu8/edit#gid=881067878)
 
 **Knowledge Base Q&A**
 * [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
