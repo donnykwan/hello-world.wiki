@@ -14,6 +14,12 @@
 
 * [Cloud.gov Github](https://github.com/cloud-gov)
 
+**Documentation**
+
+* [18F Doc Style Template](https://docs.google.com/document/d/1BovRM6thz0YWCyd32zwbh-6TYy4ON6GEc8ILDd3RLl8/edit#heading=h.p699yelunjyw)
+* [18F Content Guide](https://content-guide.18f.gov/)
+
+
 **HR**
 
 * [Self Assessment](https://docs.google.com/spreadsheets/d/1cjX1j0EGvQ87OOC5PBNHgTGXnwirqm5fIhkc7IscCu8/edit#gid=881067878)
