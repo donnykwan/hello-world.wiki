@@ -9,6 +9,7 @@
 * [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
+* [The Right Way to Present your Business Case](https://github.com/donnykwan/hello-world/wiki/The-Right-Way-to-Present-Your-Business-Case)
 
 **Technical**
 
