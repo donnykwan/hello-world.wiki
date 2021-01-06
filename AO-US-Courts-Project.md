@@ -20,6 +20,8 @@
 
 * [UX Research Scratchpad](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.sy211cvvulgb)
 
+* [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
+
 **Other Useful Doc**
 
 * [Project Background/Staffing](https://github.com/18F/staffing/issues/774)
