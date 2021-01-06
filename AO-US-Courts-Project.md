@@ -22,7 +22,7 @@
 
 * [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
 
-*[Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
+* [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
 
 **Other Useful Doc**
 
