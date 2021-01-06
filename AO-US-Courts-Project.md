@@ -28,6 +28,12 @@
 
 * [Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)
 
+**Knowledge Base Q&A**
+
+* [Q&A]()
+
+* [Acronyms]()
+
 **External URL**
 
 * [H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)
