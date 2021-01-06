@@ -1,4 +1,4 @@
-**G&A Path Analysis**
+**Projects**
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
 
