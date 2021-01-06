@@ -20,9 +20,7 @@
 
 * [Project Background/Staffing](https://github.com/18F/staffing/issues/774)
 
-* [Internal Sync](https://docs.google.com/document/d/1rWLr4rgSi2s16ASHNZjEwoQY9w1XVg7OZ0Lbyub7TKM/edit#heading=h.99h7exj74476)
-
-* [Internal Kick off](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE)
+* [Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)
 
 * [Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)
 
