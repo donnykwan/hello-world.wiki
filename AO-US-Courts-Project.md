@@ -30,9 +30,9 @@
 
 **Knowledge Base Q&A**
 
-* [Q&A]()
-
 * [Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)
+
+* [Q&A](https://github.com/donnykwan/hello-world/wiki/Q&A)
 
 **External URL**
 
