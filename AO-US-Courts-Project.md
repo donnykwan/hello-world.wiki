@@ -32,7 +32,7 @@
 
 * [Q&A]()
 
-* [Acronyms]()
+* [Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)
 
 **External URL**
 
