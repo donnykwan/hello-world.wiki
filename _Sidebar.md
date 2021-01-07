@@ -12,6 +12,7 @@
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
 * [The Right Way to Present your Business Case](https://github.com/donnykwan/hello-world/wiki/The-Right-Way-to-Present-Your-Business-Case)
 * [Customer Experience](https://docs.google.com/presentation/d/1YrD2W6BSNtxpUsNW1rEG44tE1fz7J7FEWgeKGkm9gfA/edit#slide=id.p)
+* [Digital Services Playbook](https://playbook.cio.gov/)
 
 **Technical**
 
