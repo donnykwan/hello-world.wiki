@@ -8,7 +8,9 @@
 
 * [README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)
 
-* [Ongoing Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)
+* [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)
+
+* [Ongoing 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)
 
 * [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE)
 
