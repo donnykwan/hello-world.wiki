@@ -28,8 +28,6 @@
 
 * [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)
 
-* [Demo Sign Up](https://docs.google.com/document/d/1oh73U29Ih722ZzLE3E-ZEI83xMRHeVGxUpPMwmbqkHM/edit)
-
 **Other Useful Doc**
 
 * [Project Background/Staffing](https://github.com/18F/staffing/issues/774)
