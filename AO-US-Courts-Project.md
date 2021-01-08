@@ -12,7 +12,7 @@
 
 * [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE)
 
-* [Trello](https://trello.com/b/03DgpOUQ/ao)
+* [Sprint Trello](https://trello.com/b/03DgpOUQ/ao)
 
 * [SOW](https://docs.google.com/document/d/1ZnIg_4MLBKxNmI840eYlbY0UbU8RISxffeVznavXkcw/edit#heading=h.2et92p0)
 
@@ -23,6 +23,9 @@
 * [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
 
 * [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
+
+* [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)
+
 * [Demo Sign Up](https://docs.google.com/document/d/1oh73U29Ih722ZzLE3E-ZEI83xMRHeVGxUpPMwmbqkHM/edit)
 
 **Other Useful Doc**
