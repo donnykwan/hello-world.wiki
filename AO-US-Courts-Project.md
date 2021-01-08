@@ -22,8 +22,6 @@
 
 * [UX Research Scratchpad](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.sy211cvvulgb)
 
-* [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
-
 * [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
 
 * [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)
@@ -35,6 +33,8 @@
 * [Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)
 
 * [Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)
+
+* [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
 
 **Knowledge Base Q&A**
 
