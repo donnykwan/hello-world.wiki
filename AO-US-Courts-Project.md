@@ -4,7 +4,7 @@
 
 * EM: #1393
 
-**US Courts AO Product Management (Files are controlled and not shareable outside the team)**
+**Product Management (Files are controlled and not shareable outside the team)**
 
 * [README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)
 
