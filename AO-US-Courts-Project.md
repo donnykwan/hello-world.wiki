@@ -18,6 +18,8 @@
 
 * [Sprint Trello](https://trello.com/b/03DgpOUQ/ao)
 
+* [AO Risk & Mitigation Plan](https://docs.google.com/spreadsheets/d/1uVvc79GLwcfr9AkAoZ3zvoIkLSn0g6Kn0SukYDXft2c/edit#gid=0)
+
 * [SOW](https://docs.google.com/document/d/1ZnIg_4MLBKxNmI840eYlbY0UbU8RISxffeVznavXkcw/edit#heading=h.2et92p0)
 
 * [Team Charter](https://docs.google.com/document/d/1mJXKhrozewi2l9BR-jLAvYsKnwFAOA7Dylseb8muzcY/edit#heading=h.jl3j4vv7aq89)
