@@ -6,6 +6,8 @@
 
 **Product Management (Controlled material and not shareable outside the project team)**
 
+* [User Research Questins](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)
+
 * [README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)
 
 * [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)
