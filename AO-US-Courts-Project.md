@@ -6,6 +6,8 @@
 
 **Product Management (Controlled material and not shareable outside the project team)**
 
+* [Interview Notes Folder](https://drive.google.com/drive/folders/1XyvmhtjVd3psHlLW00NYkGouzKSKaSWr)
+
 * [User Research Questions](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)
 
 * [UX Research Scratchpad](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.sy211cvvulgb)
