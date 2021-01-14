@@ -47,6 +47,7 @@
 | [Prior 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)|Meeting between AO &18F|
 |[Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)|Things to consider before production|
 |[Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)|How to measure and show success|
+|[Pacer Dev Resources](https://pacer.uscourts.gov/file-case/developer-resources)| 3rd party dev guide|
 
 ## **Knowledge Base Q&A**
 
