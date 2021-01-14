@@ -9,7 +9,7 @@
 
 | Event| Date|
 | --- |---|
-|Partner Kick Off|11/12/2021|
+|[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|11/12/2021|
 |Midpoint Progress Report Off| TBD|
 |Final Deilvery|TBD |
 
@@ -21,7 +21,6 @@
 | --- |---|
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Interview Notes Folder](https://drive.google.com/drive/folders/1XyvmhtjVd3psHlLW00NYkGouzKSKaSWr) | Research |
-| [Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)| Proposal to AO|
 | [User Research Questions](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)|Template Q|
 | [UX Research Scratchpad](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.sy211cvvulgb)|Users|
 | [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
