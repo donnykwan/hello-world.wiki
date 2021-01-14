@@ -26,13 +26,17 @@
 
 * [SOW](https://docs.google.com/document/d/1ZnIg_4MLBKxNmI840eYlbY0UbU8RISxffeVznavXkcw/edit#heading=h.2et92p0)
 
+* [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
+
+* [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)
+
+**Team Building**
+
 * [Team Charter](https://docs.google.com/document/d/1mJXKhrozewi2l9BR-jLAvYsKnwFAOA7Dylseb8muzcY/edit#heading=h.jl3j4vv7aq89)
 
 * [README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)
 
-* [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)
-
-* [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)
+* [Team Health](https://app.mural.co/t/gsa6/m/gsa6/1610139477670/bcc2bab1c8ad307f63d1c72c3c438113637ede22)
 
 **Other Useful Doc**
 
