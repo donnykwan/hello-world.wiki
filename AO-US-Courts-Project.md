@@ -52,7 +52,7 @@
 
 | Name | Description|
 | --- |---|
-|[Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)|All things Judiciary| 
+|[Acronyms/Glossary](https://docs.google.com/spreadsheets/d/1ZhENZQ144RLrt4Fj5M8fjijhIjaXdW6dN0ED0K7GCQI/edit#gid=0)|All things Judiciary| 
 |[Q&A](https://github.com/donnykwan/hello-world/wiki/Q&A)|Anything you want to ask|
 
 ## **External URL**
