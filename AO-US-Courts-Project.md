@@ -5,13 +5,13 @@
 |Project|[#1392](https://tock.18f.gov)|
 |EM| [#1393](https://tock.18f.gov) |
 
-## **Milestones**
+## **PA Milestones**
 
 | Event| Date|
 | --- |---|
 |[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|11/12/2021|
-|Midpoint Progress Report Off| TBD|
-|Final Deilvery|TBD |
+|Midpoint Progress Report | TBD|
+|Final Deliverables|TBD |
 
 
 ## **Product Management**
