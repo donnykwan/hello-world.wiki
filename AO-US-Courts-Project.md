@@ -5,7 +5,8 @@
 |Project|[#1392](https://tock.18f.gov)|
 |EM| [#1393](https://tock.18f.gov) |
 
-## **Product Management (Controlled material and not shareable outside the project team)**
+## **Product Management**
+(Controlled material and not shareable outside the project team)
 
 | Name | Description|
 | --- |---|
