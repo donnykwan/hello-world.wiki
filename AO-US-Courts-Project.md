@@ -22,7 +22,6 @@
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Interview Notes Folder](https://drive.google.com/drive/folders/1XyvmhtjVd3psHlLW00NYkGouzKSKaSWr) | Research |
 | [User Research Questions](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)|Template Q|
-| [UX Research Scratchpad](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.sy211cvvulgb)|Users|
 | [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 | [Ongoing 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)|Meeting between AO &18F|
 | [Sprint Trello](https://trello.com/b/03DgpOUQ/ao)|Backlogs|
