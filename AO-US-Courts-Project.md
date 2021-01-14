@@ -2,8 +2,8 @@
 
 | Team | Tock No.|
 | --- |---|
-|[Project](https://tock.18f.gov)|#1392|
-|[EM](https://tock.18f.gov)| #1393|
+|Project|[#1392](https://tock.18f.gov)|
+|EM| [#1393](https://tock.18f.gov)|
 
 **Product Management (Controlled material and not shareable outside the project team)**
 
