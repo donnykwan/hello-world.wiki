@@ -1,11 +1,11 @@
-**Tock**
+## **Tock**
 
 | Team | Tock No.|
 | --- |---|
 |Project|[#1392](https://tock.18f.gov)|
 |EM| [#1393](https://tock.18f.gov) |
 
-**Product Management (Controlled material and not shareable outside the project team)**
+## **Product Management (Controlled material and not shareable outside the project team)**
 
 | Name | Description|
 | --- |---|
@@ -22,7 +22,7 @@
 | [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)| Financial Info|
 |[Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)|Who's who|
 
-**Team Building**
+## **Team Building**
 
 | Name | Description|
 | --- |---|
@@ -30,7 +30,7 @@
 |[README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)|Get to know the team members|
 |[Team Health](https://app.mural.co/t/gsa6/m/gsa6/1610139477670/bcc2bab1c8ad307f63d1c72c3c438113637ede22)| How the team is doing?|
 
-**Other Useful Doc**
+## **Other Useful Doc**
 
 | Name | Description|
 | --- |---|
@@ -39,14 +39,14 @@
 |[Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)|Things to consider before production|
 |[Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)|How to measure and show success|
 
-**Knowledge Base Q&A**
+## **Knowledge Base Q&A**
 
 | Name | Description|
 | --- |---|
 |[Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)|All things Judiciary| 
 |[Q&A](https://github.com/donnykwan/hello-world/wiki/Q&A)|Anything you want to ask|
 
-**External URL**
+## **External URL**
 
 | Name | Description|
 | --- |---|
