@@ -11,7 +11,8 @@
 | --- |---|
 |[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|11/12/2021|
 |Midpoint Progress Report | TBD|
-|Final Deliverables|TBD |
+|Final Deliverables |TBD |
+|[Gantt Chart in Mural](https://app.mural.co/t/gsa6/m/gsa6/1610570583137/0d0a3f81e9485ac467511e4613ca12e4f7fb7404)| Visualized Project Schedule|
 
 
 ## **Product Management**
