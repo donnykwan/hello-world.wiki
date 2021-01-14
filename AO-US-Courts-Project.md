@@ -27,7 +27,7 @@
 | Name | Description|
 | --- |---|
 |[Team Charter](https://docs.google.com/document/d/1mJXKhrozewi2l9BR-jLAvYsKnwFAOA7Dylseb8muzcY/edit#heading=h.jl3j4vv7aq89)|Team Collaboration|
-|[README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)|Get to know the team member|
+|[README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)|Get to know the team members|
 |[Team Health](https://app.mural.co/t/gsa6/m/gsa6/1610139477670/bcc2bab1c8ad307f63d1c72c3c438113637ede22)| How the team is doing?|
 
 **Other Useful Doc**
