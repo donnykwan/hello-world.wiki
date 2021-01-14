@@ -7,7 +7,7 @@
 
 **Product Management (Controlled material and not shareable outside the project team)**
 
-| Names | Description|
+| Name | Description|
 | --- |---|
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Interview Notes Folder](https://drive.google.com/drive/folders/1XyvmhtjVd3psHlLW00NYkGouzKSKaSWr) | Research |
@@ -24,30 +24,31 @@
 
 **Team Building**
 
-* [Team Charter](https://docs.google.com/document/d/1mJXKhrozewi2l9BR-jLAvYsKnwFAOA7Dylseb8muzcY/edit#heading=h.jl3j4vv7aq89)
-
-* [README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)
-
-* [Team Health](https://app.mural.co/t/gsa6/m/gsa6/1610139477670/bcc2bab1c8ad307f63d1c72c3c438113637ede22)
+| Name | Description|
+| --- |---|
+|[Team Charter](https://docs.google.com/document/d/1mJXKhrozewi2l9BR-jLAvYsKnwFAOA7Dylseb8muzcY/edit#heading=h.jl3j4vv7aq89)|Team Collaboration|
+|[README](https://docs.google.com/document/d/1wvB5902uky8JHmyGYRjxuj1brwCTU05T3TbJLkQ1wMM/edit)|Get to know the team member|
+|[Team Health](https://app.mural.co/t/gsa6/m/gsa6/1610139477670/bcc2bab1c8ad307f63d1c72c3c438113637ede22)| How the team is doing?|
 
 **Other Useful Doc**
 
-* [Project Background/Staffing](https://github.com/18F/staffing/issues/774)
-
-* [Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)
-
-* [Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)
-
-* [Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)
+| Name | Description|
+| --- |---|
+|[Project Background/Staffing](https://github.com/18F/staffing/issues/774)| 18F Project Record|
+|[Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)| Kick off|
+|[Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)|Things to consider before production|
+|[Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)|How to measure and show success|
 
 **Knowledge Base Q&A**
 
-* [Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)
-
-* [Q&A](https://github.com/donnykwan/hello-world/wiki/Q&A)
+| Name | Description|
+| --- |---|
+|[Acronyms](https://github.com/donnykwan/hello-world/wiki/Acronyms)|All things Judiciary| 
+|[Q&A](https://github.com/donnykwan/hello-world/wiki/Q&A)|Anything you want to ask|
 
 **External URL**
 
-* [H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)
-
-* [Scaled Agile Framework](https://www.scaledagileframework.com/)
+| Name | Description|
+| --- |---|
+|[H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)|The golden rules|
+|[Scaled Agile Framework](https://www.scaledagileframework.com/)|Not that kind of Agile|
