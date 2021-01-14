@@ -9,6 +9,7 @@
 
 | Event| Date|
 | --- |---|
+|[Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)| 01/04/2021|
 |[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|11/12/2021|
 |Midpoint Progress Report | TBD|
 |Final Deliverables |TBD |
@@ -44,7 +45,6 @@
 | --- |---|
 |[Project Background/Staffing](https://github.com/18F/staffing/issues/774)| 18F Project Record|
 | [Prior 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)|Meeting between AO &18F|
-|[Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)| Kick off|
 |[Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)|Things to consider before production|
 |[Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)|How to measure and show success|
 
