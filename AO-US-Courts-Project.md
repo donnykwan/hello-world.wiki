@@ -5,6 +5,15 @@
 |Project|[#1392](https://tock.18f.gov)|
 |EM| [#1393](https://tock.18f.gov) |
 
+## **Milestones**
+
+| Event| Date|
+| --- |---|
+|Partner Kick Off|11/12/2021|
+|Midpoint Progress Report Off| TBD|
+|Final Deilvery|TBD |
+
+
 ## **Product Management**
 (Controlled material and not shareable outside the project team)
 
