@@ -23,7 +23,8 @@
 | --- |---|
 | [Weekly Ship](https://docs.google.com/document/d/1K4bZz1RH8jiypFGcSCuSj1dAZA-HfFhpFyx1HhGDVsE/edit#)| Progress Report for AO|
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
-| [Interview Notes Folder](https://drive.google.com/drive/folders/1XyvmhtjVd3psHlLW00NYkGouzKSKaSWr) | Research |
+| [Interview Summary Sheet](https://docs.google.com/spreadsheets/d/1LP1uN2MF30Zx7DcSy_PFiSmSteaNUUMml7ACNgrra6o/edit#gid=0) | Research |
+| [AirTable](https://docs.google.com/spreadsheets/d/1LP1uN2MF30Zx7DcSy_PFiSmSteaNUUMml7ACNgrra6o/edit#gid=0)|Summary & Correlation|
 | [User Research Questions](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)|Template Q|
 | [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 | [Sprint Trello](https://trello.com/b/03DgpOUQ/ao)|Backlogs|
