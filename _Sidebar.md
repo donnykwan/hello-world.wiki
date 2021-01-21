@@ -13,7 +13,8 @@
 * [The Right Way to Present your Business Case](https://github.com/donnykwan/hello-world/wiki/The-Right-Way-to-Present-Your-Business-Case)
 * [Customer Experience](https://docs.google.com/presentation/d/1YrD2W6BSNtxpUsNW1rEG44tE1fz7J7FEWgeKGkm9gfA/edit#slide=id.p)
 * [Digital Services Playbook](https://playbook.cio.gov/)
-* [ De-risking Gov't Tech Guide](https://derisking-guide.18f.gov/)
+* [De-risking Gov't Tech Guide](https://derisking-guide.18f.gov/)
+* [18F Project Leads FAQ](https://docs.google.com/document/d/1aYrYIv9psgoQDvGMXs1VW188CAipy4fgSFRPVsOMdq8/edit?ts=5ff7471e)
 
 **Technical**
 
