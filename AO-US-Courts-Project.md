@@ -65,3 +65,4 @@
 | --- |---|
 |[H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)|The golden rules|
 |[Scaled Agile Framework](https://www.scaledagileframework.com/)|Large Scale Agile|
+| [AO Strategic Direction 2017](https://docs.google.com/document/d/1xG__Ch4SFbMbIda-Nt7rGxLgEDKeeun6dE99JHGgoC0/edit)| Strategic & Mission|
