@@ -38,8 +38,8 @@
 
 | Name | Description|
 | --- |---|
-|[DPS1](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) [DPS2](https://docs.google.com/document/d/1bYiCG6rGN1e0WU67kaR16mIVpsPDS7KgcQTlw3lvwek/edit) | Department of Program Services|
-|[CMSO](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE)|Case Management Systems Office|
+|[DPS1](https://drive.google.com/file/d/1bTfAeFZKTVf5ZvsNijDyRoXW8qHSRJZL/view?usp=sharing) [DPS2](https://docs.google.com/document/d/1bYiCG6rGN1e0WU67kaR16mIVpsPDS7KgcQTlw3lvwek/edit?usp=sharing) | Department of Program Services|
+|[CMSO](https://drive.google.com/file/d/1AihUVsKTcsR9dwhwfuP7ADueHpVAxoT4/view?usp=sharing)|Case Management Systems Office|
 
 ## **Team Building**
 
