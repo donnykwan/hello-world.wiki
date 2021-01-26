@@ -22,6 +22,7 @@
 | Name | Description|
 | --- |---|
 | [AO Problem/Solution Brainstorming](https://docs.google.com/document/d/1V6M9dFNrD7-F22kGvffrG_uPWiZuM5hJ446mgWDAQg0/edit)| Technical Solution|
+| [Technical Research Plan](https://docs.google.com/document/d/1jIYNCTotdhdFV6LlnsnDKj_eoJA0_AQy1_7j0v3DXGA/edit#)|Techical Interview|
 | [Weekly Ship](https://docs.google.com/document/d/1K4bZz1RH8jiypFGcSCuSj1dAZA-HfFhpFyx1HhGDVsE/edit#)| Progress Report for AO|
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Interview Summary Sheet](https://docs.google.com/spreadsheets/d/1LP1uN2MF30Zx7DcSy_PFiSmSteaNUUMml7ACNgrra6o/edit#gid=0) | Research |
