@@ -12,7 +12,7 @@
 |[Internal Kick off](https://docs.google.com/presentation/d/116Jb3B2lXUAxwAgYR8NLs8G6CELb-8KbEiijwocAMTc/edit#slide=id.g5823d7103e_0_0)| 01/04/2021|
 |[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|01/12/2021|
 |Midpoint Progress Report | 2/15/2021|
-|Final Deliverables |T3/15/2021 |
+|Final Deliverables | 3/15/2021 |
 |[Gantt Chart in Mural](https://app.mural.co/t/gsa6/m/gsa6/1610570583137/0d0a3f81e9485ac467511e4613ca12e4f7fb7404)| Visualized Project Schedule|
 
 
