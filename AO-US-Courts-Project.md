@@ -36,13 +36,14 @@
 | [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)| Financial Info|
 | [Stakeholder Management Mural](https://app.mural.co/t/gsa6/m/gsa6/1610120299967/099b87b8909febf6ba2a01fb251032c52552ac64)|Who's who|
  
-## **US Courts Org Charts**
+## **US Courts Org Charts & Directions**
 
 | Name | Description|
 | --- |---|
 |[DPS1](https://drive.google.com/file/d/1bTfAeFZKTVf5ZvsNijDyRoXW8qHSRJZL/view?usp=sharing) [DPS2](https://docs.google.com/document/d/1bYiCG6rGN1e0WU67kaR16mIVpsPDS7KgcQTlw3lvwek/edit?usp=sharing) | Department of Program Services|
 |[CMSO](https://drive.google.com/file/d/1AihUVsKTcsR9dwhwfuP7ADueHpVAxoT4/view?usp=sharing)|Case Management Systems Office|
 |[Long Range Plan: Federal Judiciary IT](https://drive.google.com/file/d/1slz9Z49KI51NdSvVyvsOuBCD1a5mpD6P/view?usp=sharing) | Annual Plan|
+|[AO Strategic Direction 2017](https://docs.google.com/document/d/1xG__Ch4SFbMbIda-Nt7rGxLgEDKeeun6dE99JHGgoC0/edit)| Strategic & Mission|
 
 ## **Team Building**
 
@@ -76,4 +77,3 @@
 | --- |---|
 |[H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)|The golden rules|
 |[Scaled Agile Framework](https://www.scaledagileframework.com/)|Large Scale Agile|
-| [AO Strategic Direction 2017](https://docs.google.com/document/d/1xG__Ch4SFbMbIda-Nt7rGxLgEDKeeun6dE99JHGgoC0/edit)| Strategic & Mission|
