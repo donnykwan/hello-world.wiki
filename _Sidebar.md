@@ -17,7 +17,7 @@
 * [18F Project Leads FAQ](https://docs.google.com/document/d/1aYrYIv9psgoQDvGMXs1VW188CAipy4fgSFRPVsOMdq8/edit?ts=5ff7471e)
 * [Our TTS Story](https://docs.google.com/presentation/d/1X-rUNGGSfO9rwHiQ7oCrETOcR-tnrul_kgZuWDV1M2I/edit#slide=id.p1)
 
-**Market Research/Business Dve**
+**Market Research/Business Dev**
 
 * [Market Research](https://docs.google.com/presentation/d/19Av8KTS-J39DZlf8zKWQVN6tPmzSjIikSmT31MZfm-w/edit?ts=60340bca#slide=id.gb38c439d91_0_920)
 
