@@ -22,6 +22,7 @@
 | Name | Description|
 | --- |---|
 | [AO Problem/Solution Brainstorming](https://docs.google.com/document/d/1V6M9dFNrD7-F22kGvffrG_uPWiZuM5hJ446mgWDAQg0/edit)| Technical Solution|
+| [Technical Research Deck](https://docs.google.com/presentation/d/1xytY6iwRdDDIqhAihvMDWUkPE_8MopKiyiOTbLtDWgo/edit#slide=id.gb9eb67b2c4_0_428) | Draft |
 | [Findings & Recommendations Draft](https://docs.google.com/document/d/1NTfb2hjEzspvgNrrQrOecE3P02Y89FtD46HESVt_yHU/edit#)| Recommendations|
 | [Technical Research Plan](https://docs.google.com/document/d/1jIYNCTotdhdFV6LlnsnDKj_eoJA0_AQy1_7j0v3DXGA/edit#)|Techical Interview|
 | [Project Schedule](https://docs.google.com/presentation/d/1TFzdSCJ2WKNMxdbWhQwriLkhSAhzK01NG90ot1_DpmE/edit#slide=id.p)| PA Schedule|
