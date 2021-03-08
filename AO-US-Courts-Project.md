@@ -23,7 +23,6 @@
 | Name | Description|
 | --- |---|
 | [AO Problem/Solution Brainstorming](https://docs.google.com/document/d/1V6M9dFNrD7-F22kGvffrG_uPWiZuM5hJ446mgWDAQg0/edit)| Technical Solution|
-| [Technical Research Deck](https://docs.google.com/presentation/d/1xytY6iwRdDDIqhAihvMDWUkPE_8MopKiyiOTbLtDWgo/edit#slide=id.gb9eb67b2c4_0_428) | Draft |
 | [Findings & Recommendations Draft](https://docs.google.com/document/d/1NTfb2hjEzspvgNrrQrOecE3P02Y89FtD46HESVt_yHU/edit#)| Recommendations|
 | [Dave's UX Brain Dump](https://docs.google.com/document/d/18-wH1jllP1MmQ_PDufOSOwQsOM59kDhubDcpjQYPpvw/edit?ts=6035b4d8#heading=h.pya9g5uwodj2) | UI/UX |
 | [Technical Research Plan](https://docs.google.com/document/d/1jIYNCTotdhdFV6LlnsnDKj_eoJA0_AQy1_7j0v3DXGA/edit#)|Technical Interview|
