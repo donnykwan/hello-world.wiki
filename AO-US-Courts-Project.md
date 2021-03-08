@@ -14,7 +14,7 @@
 |[Midpoint Progress Report](https://docs.google.com/presentation/d/1k06ektRzvxHvbBhrePGBBcqNuSfm-KAgEpsvRvWEDis/edit#slide=id.gb952845397_0_14) | 2/17/2021|
 |Semi-Final [Part 1](https://docs.google.com/presentation/d/1Vj4s1DPlsX_jtNUdBdCkhBVB-IQKrDy1ldWehEP0K4I/edit#slide=id.gba1743b98d_0_0) [Part 2](https://docs.google.com/presentation/d/18NfSrYrvI9-Nqplh7FuU_WAdb4oMpB5RaE8KBBp0_Go/edit#slide=id.gba1743b98d_0_0) [Part 3]()|
 |Final Deliverables [Slides]() [Report]() | 3/15/2021 |
-|[Gantt Chart in Mural](https://app.mural.co/t/gsa6/m/gsa6/1610570583137/0d0a3f81e9485ac467511e4613ca12e4f7fb7404)| Visualized Project Schedule|
+|[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
 
 
 ## **Product Management**
