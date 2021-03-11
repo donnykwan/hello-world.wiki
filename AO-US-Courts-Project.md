@@ -84,3 +84,4 @@
 |[US Courts Analysis & Report](https://www.uscourts.gov/statistics-reports/analysis-reports)| Statistics|
 [Judiciary Conference](https://www.uscourts.gov/about-federal-courts/governance-judicial-conference/about-judicial-conference)| JCUS|
 [Strategic Plan for the Federal Judiciary](https://drive.google.com/file/d/1U40bAG-TcEUWdDwVbGwdN01t9Bx5-yj-/view?usp=sharing) |Sept 2020|
+[Long Range Plan for IT in the Federal Judiciary](https://drive.google.com/file/d/1slz9Z49KI51NdSvVyvsOuBCD1a5mpD6P/view)|Annual Report to Congress|
