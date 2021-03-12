@@ -16,6 +16,7 @@
 |Final Deliverables [Slides]() [Report]() | 3/15/2021 |
 |[E&I](https://docs.google.com/document/d/11lQ812NYaGMZF6kJzvFvjb0bKSho5-i315TJmviMx54/edit)|E&I Working Doc|
 |[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
+|[Final Weeks Schedule](https://docs.google.com/presentation/d/1afNdgX3wdBZ8rqcvFc7dXLvWdn1Xy3KvCqVatR_0Gig/edit#slide=id.gc4344a91af_0_221)| Last 3 Week Schedule|
 
 
 ## **Product Management**
