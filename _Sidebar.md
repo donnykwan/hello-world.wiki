@@ -30,6 +30,7 @@
 * [18F Doc Style Template](https://docs.google.com/document/d/1BovRM6thz0YWCyd32zwbh-6TYy4ON6GEc8ILDd3RLl8/edit#heading=h.p699yelunjyw)
 * [18F Content Guide](https://content-guide.18f.gov/)
 * [18F Icon Starter](https://docs.google.com/presentation/d/11E9IBb1JkNWz5FLkipXJCmhtKJQa2EL3h0W3EqPZYNQ/edit#slide=id.g5ecdbbee9e_0_0)
+* [18F Visual Identity](https://brand.18f.gov/) 
 
 **HR**
 
