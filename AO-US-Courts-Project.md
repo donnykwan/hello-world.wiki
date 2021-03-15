@@ -13,7 +13,7 @@
 |[Partner Kick Off/Research Proposal](https://docs.google.com/document/d/1N-BPWAlh4RDFbIbrtbjaMrrL1Oxw3Pd5lU-6qbY8m-U/edit)|01/12/2021|
 |[Midpoint Progress Report](https://docs.google.com/presentation/d/1k06ektRzvxHvbBhrePGBBcqNuSfm-KAgEpsvRvWEDis/edit#slide=id.gb952845397_0_14) | 2/17/2021|
 |Semi-Final [Part 1](https://docs.google.com/presentation/d/1Vj4s1DPlsX_jtNUdBdCkhBVB-IQKrDy1ldWehEP0K4I/edit#slide=id.gba1743b98d_0_0) [Part 2](https://docs.google.com/presentation/d/18NfSrYrvI9-Nqplh7FuU_WAdb4oMpB5RaE8KBBp0_Go/edit#slide=id.gba1743b98d_0_0) [Part 3]()|
-|Final Deliverables [Slides]() [Report]() | 3/15/2021 |
+|Final Deliverables [Slides](https://docs.google.com/presentation/d/1Vj4s1DPlsX_jtNUdBdCkhBVB-IQKrDy1ldWehEP0K4I/edit#slide=id.gc3b1a0d5e9_0_1) [Report](https://docs.google.com/document/d/1NTfb2hjEzspvgNrrQrOecE3P02Y89FtD46HESVt_yHU/edit#) | 3/15/2021 |
 |[E&I](https://docs.google.com/document/d/11lQ812NYaGMZF6kJzvFvjb0bKSho5-i315TJmviMx54/edit)|E&I Working Doc|
 |[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
 |[Final Weeks Schedule](https://docs.google.com/presentation/d/1afNdgX3wdBZ8rqcvFc7dXLvWdn1Xy3KvCqVatR_0Gig/edit#slide=id.gc4344a91af_0_221)| Last 3 Week Schedule|
