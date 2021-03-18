@@ -16,7 +16,7 @@
 * [18F Project Leads FAQ](https://docs.google.com/document/d/1aYrYIv9psgoQDvGMXs1VW188CAipy4fgSFRPVsOMdq8/edit?ts=5ff7471e)
 * [Our TTS Story](https://docs.google.com/presentation/d/1X-rUNGGSfO9rwHiQ7oCrETOcR-tnrul_kgZuWDV1M2I/edit#slide=id.p1)
 * [Team Lead](https://docs.google.com/document/d/1msz9Qw64Vz3_wCz5UqJWjpVJ6I3bmieiYMuheip33HI/edit#)
-*[DevSecOps](https://docs.google.com/presentation/d/1W5YzpX-ZLk46rP72BheDbAgdK2flSsfRQzetG4tbZgI/edit#slide=id.g25a3797646_0_2686)
+* [DevSecOps](https://docs.google.com/presentation/d/1W5YzpX-ZLk46rP72BheDbAgdK2flSsfRQzetG4tbZgI/edit#slide=id.g25a3797646_0_2686)
 
 **Market Research/Business Dev**
 
