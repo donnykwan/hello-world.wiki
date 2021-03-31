@@ -27,6 +27,7 @@
 **Technical**
 
 * [Cloud.gov Github](https://github.com/cloud-gov)
+* [DHS AI strategy](https://www.dhs.gov/sites/default/files/publications/dhs_ai_strategy.pdf)
 
 **Documentation**
 
