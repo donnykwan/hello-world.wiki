@@ -5,7 +5,6 @@
 
 **18F Product Management**
 
-* [Cloud Computing](https://docs.google.com/presentation/d/1bKcND-R2BTcOiZQH-A0cvgfrCBWph7-Uq-LGlKM1sBs/edit#slide=id.g46c8ba97d9_0_283)
 * [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
@@ -28,6 +27,9 @@
 
 * [Cloud.gov Github](https://github.com/cloud-gov)
 * [DHS AI strategy](https://www.dhs.gov/sites/default/files/publications/dhs_ai_strategy.pdf)
+* [Intro to Cloud Computing](https://docs.google.com/presentation/d/1bKcND-R2BTcOiZQH-A0cvgfrCBWph7-Uq-LGlKM1sBs/edit#slide=id.g46c8ba97d9_0_283)
+* [GSA Federal Cloud Strategy ](https://drive.google.com/drive/folders/1xXS-XphCIOnLX7HSViuQlIiEq75n6qAO)
+
 
 **Documentation**
 
