@@ -50,7 +50,7 @@
 | --- |---|
 |[AO](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | Administrative Office Org Chart|
 |[CMSO](https://drive.google.com/file/d/1AihUVsKTcsR9dwhwfuP7ADueHpVAxoT4/view?usp=sharing)|Case Management Systems Office|
-|[AO Missions and Functions] (https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | Functions of Each Department|
+|[AO Missions and Functions](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | Function of Each Department|
 |[Long Range Plan: Federal Judiciary IT](https://drive.google.com/file/d/1slz9Z49KI51NdSvVyvsOuBCD1a5mpD6P/view?usp=sharing) | Annual Plan|
 |[AO Strategic Direction 2017](https://docs.google.com/document/d/1xG__Ch4SFbMbIda-Nt7rGxLgEDKeeun6dE99JHGgoC0/edit)| Strategic & Mission|
 
@@ -68,7 +68,7 @@
 | Name | Description|
 | --- |---|
 |[Project Background/Staffing](https://github.com/18F/staffing/issues/774)| 18F Project Record|
-| [Prior 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)|Meeting between AO &18F|
+|[Prior 18F+AO Meeting Note](https://docs.google.com/document/d/1tj4RADNc8EvvTMvCDo_KdQSZ4_DVkMKllpC-GiopQcM/edit?ts=5ff88c64#)|Meeting between AO &18F|
 |[Validating the path to production](https://docs.google.com/document/d/14nCznE0ofUxrQL50EokkLOS2_UPQyor7-W9OHjXH2XY/edit)|Things to consider before production|
 |[Project Impact Rubric](https://docs.google.com/document/d/109fCU5QA-z_6kHhnrLZo9nhNr5kG5d4zU002nzCsIkA/edit)|How to measure and show success|
 |[Pacer Dev Resources](https://pacer.uscourts.gov/file-case/developer-resources)| 3rd party dev guide|
