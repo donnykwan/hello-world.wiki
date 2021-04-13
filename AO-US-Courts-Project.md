@@ -50,7 +50,7 @@
 | --- |---|
 |[AO](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | Administrative Office Org Chart|
 |[CMSO](https://drive.google.com/file/d/1AihUVsKTcsR9dwhwfuP7ADueHpVAxoT4/view?usp=sharing)|Case Management Systems Office|
-|[AO Missions and Functions](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | Function of Each Department|
+|[AO Missions and Functions](https://drive.google.com/file/d/1udEeCfqR5mlyZDX_6NdvS-U9VK2B98YG/view?usp=sharing) | Function of Each Department|
 |[Long Range Plan: Federal Judiciary IT](https://drive.google.com/file/d/1slz9Z49KI51NdSvVyvsOuBCD1a5mpD6P/view?usp=sharing) | Annual Plan|
 |[AO Strategic Direction 2017](https://docs.google.com/document/d/1xG__Ch4SFbMbIda-Nt7rGxLgEDKeeun6dE99JHGgoC0/edit)| Strategic & Mission|
 
