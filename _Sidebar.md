@@ -1,7 +1,7 @@
 **Projects**
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
-* [AO US Courts: PA](https://github.com/donnykwan/hello-world/wiki/AO-US-Courts-Project)
+* [AO US Courts: PA & E&I](https://github.com/donnykwan/hello-world/wiki/AO-US-Courts-Project)
 
 **18F Product Management**
 
