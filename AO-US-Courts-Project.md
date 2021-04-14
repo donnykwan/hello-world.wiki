@@ -9,7 +9,7 @@
 
 | Name | Description|
 | --- |---|
-|[E&I](https://docs.google.com/document/d/11lQ812NYaGMZF6kJzvFvjb0bKSho5-i315TJmviMx54/edit)|E&I Working Doc|
+|[E&I](https://docs.google.com/document/d/1fV6bMI7LMeyaQh3r8g_SGpvi2DiJyJuFZDVp8bgTsw0/edit#)|E&I Working Doc|
 |[Internal Kickoff](https://docs.google.com/presentation/d/1RGssheDKo7fEVZFNof5ZbnScOsm5Xb3_j-YyZgfJfyw/edit#slide=id.g58f55e6c31_0_327) | Kick off|
 |[Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 |[Risk Mitigation](https://docs.google.com/spreadsheets/d/1z9S6XQ2oE1q9E8NZrLghpsljdEeNBL90P50PbCOLfAY/edit#gid=0)| Risk Management |
