@@ -14,6 +14,7 @@
 |[Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 |[Risk Mitigation](https://docs.google.com/spreadsheets/d/1z9S6XQ2oE1q9E8NZrLghpsljdEeNBL90P50PbCOLfAY/edit#gid=0)| Risk Management |
 |[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
+|[Team Norms and Charter](https://docs.google.com/document/d/1NOmsX4fTvUCutcCsH4BdKqdW90ml8NUijRdtiPBMPus/edit?ts=60771025#)| Yeah Let's do it|
 
 ## **PA Milestones**
 
