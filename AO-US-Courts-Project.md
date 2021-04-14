@@ -11,6 +11,7 @@
 | --- |---|
 |[E&I](https://docs.google.com/document/d/11lQ812NYaGMZF6kJzvFvjb0bKSho5-i315TJmviMx54/edit)|E&I Working Doc|
 |[Internal Kickoff](https://docs.google.com/presentation/d/1RGssheDKo7fEVZFNof5ZbnScOsm5Xb3_j-YyZgfJfyw/edit#slide=id.g58f55e6c31_0_327) | Kick off|
+|[Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 
 
 ## **PA Milestones**
@@ -43,7 +44,6 @@
 | [AirTable](https://airtable.com/tblItzmFzN95Dxvs7/viwscUkkyLtFUk16Q?blocks=hide)|Summary & Correlation|
 | [User role Pain Points & Needs](https://docs.google.com/document/d/1yjVUPdqPpD96lIUqwEfD1Mxc2NOpTeHFKGP3a3IA5qo/edit#heading=h.pscqyhwgb0s) |User Based Summary|
 | [User Research Questions](https://docs.google.com/document/d/14gd_2r6TGCXsMP0ySuQI3-igs2UIqlnLKhklxpOzCgk/edit#heading=h.kuy1u0mcedks)|Template Q|
-| [Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 | [Sprint Trello](https://trello.com/b/03DgpOUQ/ao)|Backlogs|
 | [AO Risk & Mitigation Plan](https://docs.google.com/spreadsheets/d/1uVvc79GLwcfr9AkAoZ3zvoIkLSn0g6Kn0SukYDXft2c/edit#gid=0)|Risks|
 | [SOW](https://docs.google.com/document/d/1ZnIg_4MLBKxNmI840eYlbY0UbU8RISxffeVznavXkcw/edit#heading=h.2et92p0)|Statement of Work|
