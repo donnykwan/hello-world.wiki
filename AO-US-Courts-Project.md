@@ -15,6 +15,7 @@
 |[Risk Mitigation](https://docs.google.com/spreadsheets/d/1z9S6XQ2oE1q9E8NZrLghpsljdEeNBL90P50PbCOLfAY/edit#gid=0)| Risk Management |
 |[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
 |[Team Norms and Charter](https://docs.google.com/document/d/1NOmsX4fTvUCutcCsH4BdKqdW90ml8NUijRdtiPBMPus/edit?ts=60771025#)| Yeah Let's do it|
+| [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 
 ## **PA Milestones**
 
@@ -40,7 +41,6 @@
 | [User Research Results](https://app.mural.co/t/gsa6/m/gsa6/1614299171571/9002f499059c44a5b20df06b96632258a2af592b) | Research summary of out 100+ Interviews|
 | [Project Schedule](https://docs.google.com/presentation/d/1TFzdSCJ2WKNMxdbWhQwriLkhSAhzK01NG90ot1_DpmE/edit#slide=id.p)| PA Schedule|
 | [Weekly Ship](https://docs.google.com/document/d/1K4bZz1RH8jiypFGcSCuSj1dAZA-HfFhpFyx1HhGDVsE/edit#)| Progress Report for AO|
-| [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Interview Summary Sheet](https://docs.google.com/spreadsheets/d/1LP1uN2MF30Zx7DcSy_PFiSmSteaNUUMml7ACNgrra6o/edit#gid=0) | Research |
 | [AirTable](https://airtable.com/tblItzmFzN95Dxvs7/viwscUkkyLtFUk16Q?blocks=hide)|Summary & Correlation|
 | [User role Pain Points & Needs](https://docs.google.com/document/d/1yjVUPdqPpD96lIUqwEfD1Mxc2NOpTeHFKGP3a3IA5qo/edit#heading=h.pscqyhwgb0s) |User Based Summary|
