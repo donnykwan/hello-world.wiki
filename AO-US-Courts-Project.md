@@ -18,6 +18,7 @@
 | [Project G Folder](https://drive.google.com/drive/folders/1CYt1NCS98CyHbrSqLentIfqmfhdk3VlE) | All documents |
 | [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)| Financial Info|
 | [Weekly Ship](https://docs.google.com/document/d/1K4bZz1RH8jiypFGcSCuSj1dAZA-HfFhpFyx1HhGDVsE/edit#)| Progress Report for AO|
+| [Schedule](https://docs.google.com/presentation/d/1pmydwkJdKBO1Qi-t2MJka0hUTYDXm2HxM9F08_EhZRU/edit#slide=id.gd232dec035_2_299)| high level schedule|
 
 ## **PA Milestones**
 
