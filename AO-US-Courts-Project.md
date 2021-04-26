@@ -20,7 +20,7 @@
 | [Burn Doc](https://docs.google.com/spreadsheets/d/1KxgtBWr2-YEzq3vTl3npnflrvHxiMySYk5t0m0dbXEM/edit#gid=74707227)| Financial Info|
 | [Weekly Ship](https://docs.google.com/document/d/1K4bZz1RH8jiypFGcSCuSj1dAZA-HfFhpFyx1HhGDVsE/edit#)| Progress Report for AO|
 | [Stakeholder and user research at USGS](https://docs.google.com/presentation/d/13aEdpSrT__rlu4QtBszyOuMVSu0mg5-DVpEnbiUxrak/edit#slide=id.gf774b1724_1_76) | Reference|
-
+| [18F/CHAP/CEO/ACMS Meeting](https://docs.google.com/document/d/1cPhyvo0wMIXPLzoRbzBTQD70WnKvFdXsNClKmmtWDlw/edit)| Research Meeting|
 
 ## **PA Milestones**
 
