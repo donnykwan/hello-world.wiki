@@ -11,7 +11,7 @@
 | --- |---|
 |[AO Kickoff](https://docs.google.com/presentation/d/1pmydwkJdKBO1Qi-t2MJka0hUTYDXm2HxM9F08_EhZRU/edit#slide=id.gd232dec035_2_299)|AO Kickoff|
 |[Internal Kickoff](https://docs.google.com/presentation/d/1RGssheDKo7fEVZFNof5ZbnScOsm5Xb3_j-YyZgfJfyw/edit#slide=id.g58f55e6c31_0_327) | 18F Kick off |
-|[E&I doc](https://docs.google.com/document/d/1fV6bMI7LMeyaQh3r8g_SGpvi2DiJyJuFZDVp8bgTsw0/edit#) [Slides](https://docs.google.com/presentation/d/12CCHvXLOjbqw15dIQv_qVkvgc-Bo12tnzHZAektGSF4/edit#slide=id.p)|E&I Working Doc|
+|[E&I doc](https://docs.google.com/document/d/1fV6bMI7LMeyaQh3r8g_SGpvi2DiJyJuFZDVp8bgTsw0/edit#)|E&I Working Doc|
 |[Ongoing Internal Note](https://docs.google.com/document/d/1mX1TJ9HWY0elcSMi0w_XDsBWBpG9S_FnVAd0jmbOO4U/edit)|All Internal Meeting Notes|
 |[Risk Mitigation](https://docs.google.com/spreadsheets/d/1z9S6XQ2oE1q9E8NZrLghpsljdEeNBL90P50PbCOLfAY/edit#gid=0)| Risk Management |
 |[All AO Mural](https://app.mural.co/t/gsa6/r/1610119963774)| AO Mural Boards|
