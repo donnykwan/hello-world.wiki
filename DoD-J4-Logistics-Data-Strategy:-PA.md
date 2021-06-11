@@ -21,6 +21,15 @@
 | [Project G folder](https://drive.google.com/drive/u/0/folders/1EPToy5tl300B3qTVLZUFH5M_OanLIbFV) | Google folder|
 
 
+## **Team Building**
+
+| Name | Description|
+| --- |---|
+|[Team Charter]( )|Team Collaboration|
+|[Team Bios](https://docs.google.com/document/d/1s8G2R4pBkT-UmCGs4kC54YzhC5Hm-Ti6YZpzfJMV-SY/edit)| About AO |
+|[Team Health]( )| How the team is doing?|
+<!-- |[Retro] )|Retrospective| -->
+
 ## **External Partner Websites**
 
 | Name | Description|
