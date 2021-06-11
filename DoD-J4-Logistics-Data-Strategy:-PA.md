@@ -2,7 +2,7 @@
 
 | Team | Tock No.|
 | --- |---|
-|Project|[#1465](https://tock.18f.gov) Use this|
+|Project|[#1465](https://tock.18f.gov)|
  
 
 
