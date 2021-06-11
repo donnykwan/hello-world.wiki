@@ -25,7 +25,7 @@
 
 | Name | Description|
 | --- |---|
-| [Interlink](https://www.intelink.gov/#intelink-front-page)| Interlink require a PIV card|
+| [Interlink](https://www.intelink.gov/#intelink-front-page)| Interlink requires a PIV card|
 | [Intershare](https://intelshare.intelink.gov/sites/Joint_Staff/J4/J4%20Webpart%20Page%20Library/GSA%20Logistics%20Data%20Path%20Analysis.aspx) | Shared Docs|
 
 
