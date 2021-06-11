@@ -6,6 +6,8 @@
 
 **18F Product Management**
 
+* [Team Lead Toolbox](https://github.com/18F/Project-Leadership-Collective/wiki/Project-lead-toolbox)
+* [Team Lead Doc](https://docs.google.com/document/d/1msz9Qw64Vz3_wCz5UqJWjpVJ6I3bmieiYMuheip33HI/edit#)
 * [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
@@ -15,7 +17,6 @@
 * [De-risking Gov't Tech Guide](https://derisking-guide.18f.gov/)
 * [18F Project Leads FAQ](https://docs.google.com/document/d/1aYrYIv9psgoQDvGMXs1VW188CAipy4fgSFRPVsOMdq8/edit?ts=5ff7471e)
 * [Our TTS Story](https://docs.google.com/presentation/d/1X-rUNGGSfO9rwHiQ7oCrETOcR-tnrul_kgZuWDV1M2I/edit#slide=id.p1)
-* [Team Lead](https://docs.google.com/document/d/1msz9Qw64Vz3_wCz5UqJWjpVJ6I3bmieiYMuheip33HI/edit#)
 * [DevSecOps](https://docs.google.com/presentation/d/1W5YzpX-ZLk46rP72BheDbAgdK2flSsfRQzetG4tbZgI/edit#slide=id.g25a3797646_0_2686)
 * [Timber Sales Permitting PA](https://docs.google.com/presentation/d/1bSnIv3IbDylYl6c65otB7Mdb59on7jBFckZ7niYOBlM/edit#slide=id.g5e466ccf32_2_5000)
 
