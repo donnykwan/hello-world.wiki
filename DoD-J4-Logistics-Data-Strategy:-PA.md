@@ -11,7 +11,7 @@
 | Event| Date|
 | --- |---|
 |[Internal Kick off]( )| |
-|[Partner Kick Off/Research Proposal]()||
+|[Partner Kick Off]()||
 
 ## **Product Management**
 
