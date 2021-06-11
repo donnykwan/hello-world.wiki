@@ -26,7 +26,7 @@
 | Name | Description|
 | --- |---|
 |[Team Charter]( )|Team Collaboration|
-|[Team Bios](https://docs.google.com/document/d/1s8G2R4pBkT-UmCGs4kC54YzhC5Hm-Ti6YZpzfJMV-SY/edit)| About AO |
+|[Team Bios](https://docs.google.com/document/d/1s8G2R4pBkT-UmCGs4kC54YzhC5Hm-Ti6YZpzfJMV-SY/edit)| About the Team |
 |[Team Health]( )| How the team is doing?|
 <!-- |[Retro] )|Retrospective| -->
 
