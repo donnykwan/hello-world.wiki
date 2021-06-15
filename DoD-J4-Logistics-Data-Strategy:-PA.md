@@ -10,7 +10,7 @@
 
 | Event| Date|
 | --- |---|
-|[Internal Kick off]( )| |
+|[Internal Kick off](https://docs.google.com/document/d/13gtjSJ7Gp5mOCj00tqbsTU8Fm5ULA_EvkfdzxWMYx3U/edit# )|KO |
 |[Partner Kick Off]()||
 
 ## **Product Management**
@@ -19,7 +19,9 @@
 | --- |---|
 | [Background Materials G folder](https://drive.google.com/drive/u/0/folders/1MI-7wIo-LOKnpyBsFIDpe56ePR_iCy9V)| Background Info|
 | [Project G folder](https://drive.google.com/drive/u/0/folders/1EPToy5tl300B3qTVLZUFH5M_OanLIbFV) | Google folder|
-| [Project SoW]( ) |The Deliverables|
+| [Project SoW]( https://docs.google.com/document/d/1WeOr8z55yP5HSziyi5LaoeXO0xIHH3eMU2jBpRqbe2c/edit) |The Deliverables|
+| [Project README]( https://docs.google.com/document/d/1aFt4mLbcVyT2ziVmgCsGSYQNTPi67JK891raDtxqYXc/edit#) |Project README|
+
 
 ## **Team Building**
 
