@@ -23,6 +23,12 @@
 | [Project README]( https://docs.google.com/document/d/1aFt4mLbcVyT2ziVmgCsGSYQNTPi67JK891raDtxqYXc/edit#) |Project README|
 
 
+## **Research**
+
+| Name | Description|
+| --- |---|
+| Random Notes ()| Notes |
+
 ## **Team Building**
 
 | Name | Description|
