@@ -27,7 +27,7 @@
 
 | Name | Description|
 | --- |---|
-| Random Notes ()| Notes |
+| Random Notes (https://github.com/donnykwan/hello-world/wiki/Random-Notes)| Notes |
 
 ## **Team Building**
 
