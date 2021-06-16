@@ -10,8 +10,8 @@
 
 | Event| Date|
 | --- |---|
-|[Internal Kick off](https://docs.google.com/document/d/13gtjSJ7Gp5mOCj00tqbsTU8Fm5ULA_EvkfdzxWMYx3U/edit# )|KO 06/14/21 |
-|[Partner Kick Off](https://docs.google.com/presentation/d/1u99rs0Td86mJHIHVk4yopZ9O7eTwuA6lp3Xu400P7Jg/edit#slide=id.g5b86dd7d66_2_0)| External KO 06/21/21|
+|[Internal Kick off](https://docs.google.com/document/d/13gtjSJ7Gp5mOCj00tqbsTU8Fm5ULA_EvkfdzxWMYx3U/edit# )|06/14/21 |
+|[Partner Kick Off](https://docs.google.com/presentation/d/1u99rs0Td86mJHIHVk4yopZ9O7eTwuA6lp3Xu400P7Jg/edit#slide=id.g5b86dd7d66_2_0)|06/21/21|
 
 ## **Product Management**
 
