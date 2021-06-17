@@ -45,4 +45,4 @@
 | [Interlink](https://www.intelink.gov/#intelink-front-page)| Interlink requires a PIV card|
 | [Intershare](https://intelshare.intelink.gov/sites/Joint_Staff/J4/J4%20Webpart%20Page%20Library/GSA%20Logistics%20Data%20Path%20Analysis.aspx) | Shared Docs|
 | [Mission of J4 Logistics](https://www.jcs.mil/Directorates/J4-Logistics/) | About J4 Logistics|
-
+| [J4 Strategic Plan](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Shared%20Documents/J4_StrategicPlan_vFINAL.pdf&action=default) | 2010-2014 |
