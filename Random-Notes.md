@@ -9,8 +9,7 @@
 | | "“The essence of joint operations is not only to match each Service to its proper situation so that it contributes most effectively to success, but also to combine Service capabilities such that each enhances the effectiveness and compensates for the vulnerabilities of the others.” – 2009 Capstone Concept for Joint Operations |
 | | “The essence of flexibility is in the mind of the commander, the substance of flexibility is in logistics.” – RADM Henry E. Eccles, United
 States Navy |
-| | “If you are going to achieve excellence in big things, you develop the habit in little
-matters. Excellence is not an exception, it is a prevailing attitude.” – GEN Colin Powell (Ret.), Former Chairman of the JointChiefs of Staff|
+| | “If you are going to achieve excellence in big things, you develop the habit in little matters. Excellence is not an exception, it is a prevailing attitude.” – GEN Colin Powell (Ret.), Former Chairman of the Joint Chiefs of Staff|
 
 
 
