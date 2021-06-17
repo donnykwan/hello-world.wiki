@@ -28,6 +28,7 @@
 | Name | Description|
 | --- |---|
 | [Random Notes](https://github.com/donnykwan/hello-world/wiki/Random-Notes)| Notes |
+| [Acronym ](https://docs.google.com/spreadsheets/d/1nqTW9i0u4kzikD7j9XIXt4uPx_qxClHmFi8MypLDk2o/edit#gid=0) | & DoD Terms|
 
 ## **Team Building**
 
