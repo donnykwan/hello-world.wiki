@@ -7,4 +7,8 @@
 | | The Joint Logistics Enterprise will include the full range of logistics capabilities and processes. More capable than the sum of its parts, the Joint Logistics Enterprise will provide an unassailable strategic advantage when integrated, synchronized, and optimized.|
 | | “No operation should ever be constrained by logistics.” – Gen James Mattis, Commander, U.S. Joint Forces Command |
 | | "“The essence of joint operations is not only to match each Service to its proper situation so that it contributes most effectively to success, but also to combine Service capabilities such that each enhances the effectiveness and compensates for the vulnerabilities of the others.” – 2009 Capstone Concept for Joint Operations |
+| | “The essence of flexibility is in the mind of the commander, the substance of flexibility is in logistics.” – RADM Henry E. Eccles, United
+States Navy |
+
+
 
