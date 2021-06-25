@@ -3,7 +3,7 @@
 | Team | Tock No.|
 | --- |---|
 |Project|[#1465](https://tock.18f.gov)|
- 
+|[Weekly Ship](https://docs.google.com/document/d/1aMMfGbBhgXW6EW4wHkoLTF60sZqJ0ETKNODpS7xjHBs/edit#)| Email by EOB Friday | 
 
 
 ## **PA Milestones**
