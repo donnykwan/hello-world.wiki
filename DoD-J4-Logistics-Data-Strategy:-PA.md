@@ -56,4 +56,5 @@
 | [Joint Logistics White Paper](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Shared%20Documents/JLWP_v1.00_04_June_Signed.pdf&action=default) | 2010 (8-20 Years Plan) |
 | [JAIC-CIO](https://dodcio.defense.gov/About-DoD-CIO/Organization/JAIC/)| CIO office|
 | [JAIC](https://www.ai.mil/)| AI for military |
+| [Presidential Document on AI](https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence)| US leadership in AI|
 
