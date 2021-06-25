@@ -54,3 +54,6 @@
 | [Joint Logistic Annual Guidance](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Shared%20Documents/Annual%20Guidance%2020100128.pdf&action=default)|Annual 2010 (1-2 Years Plan)|
 | [J4 Strategic Plan](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Shared%20Documents/J4_StrategicPlan_vFINAL.pdf&action=default) | 2010-2014  (3-5 Years plan)|
 | [Joint Logistics White Paper](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Shared%20Documents/JLWP_v1.00_04_June_Signed.pdf&action=default) | 2010 (8-20 Years Plan) |
+| [JAIC-CIO](https://dodcio.defense.gov/About-DoD-CIO/Organization/JAIC/)| CIO office|
+| [JAIC](https://www.ai.mil/)| AI for military |
+
