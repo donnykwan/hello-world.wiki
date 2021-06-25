@@ -23,6 +23,7 @@
 | [Project G folder](https://drive.google.com/drive/u/0/folders/1EPToy5tl300B3qTVLZUFH5M_OanLIbFV) | Google folder|
 | [Project SoW]( https://docs.google.com/document/d/1WeOr8z55yP5HSziyi5LaoeXO0xIHH3eMU2jBpRqbe2c/edit) |The Deliverables|
 | [Project README]( https://docs.google.com/document/d/1aFt4mLbcVyT2ziVmgCsGSYQNTPi67JK891raDtxqYXc/edit#) |Project README|
+| [Project Kanban](https://trello.com/b/yKujVgKY/kanban) | Project Agile Task List |
 
 
 ## **Research**
