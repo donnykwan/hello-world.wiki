@@ -24,7 +24,7 @@
 | [Project SoW]( https://docs.google.com/document/d/1WeOr8z55yP5HSziyi5LaoeXO0xIHH3eMU2jBpRqbe2c/edit) |The Deliverables|
 | [Project README]( https://docs.google.com/document/d/1aFt4mLbcVyT2ziVmgCsGSYQNTPi67JK891raDtxqYXc/edit#) |Project README|
 | [Project Kanban](https://trello.com/b/yKujVgKY/kanban) | Project Agile Task List |
-
+| [Risk and Mitigation](https://docs.google.com/spreadsheets/d/1xgIp2rGr6oGT3UxewXzjlvWx7mEB5rYP3BcMDASAws4/edit#gid=0) | Risks |
 
 ## **Research**
 
