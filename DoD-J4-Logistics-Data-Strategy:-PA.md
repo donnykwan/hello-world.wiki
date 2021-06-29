@@ -25,6 +25,7 @@
 | [Project README]( https://docs.google.com/document/d/1aFt4mLbcVyT2ziVmgCsGSYQNTPi67JK891raDtxqYXc/edit#) |Project README|
 | [Project Kanban](https://trello.com/b/yKujVgKY/kanban) | Project Agile Task List |
 | [Risk and Mitigation](https://docs.google.com/spreadsheets/d/1xgIp2rGr6oGT3UxewXzjlvWx7mEB5rYP3BcMDASAws4/edit#gid=0) | Risks |
+| [Mural](https://app.mural.co/t/gsa6/r/1624996234139)|Schedules, Persona, Team Health etc|
 
 ## **Research**
 
