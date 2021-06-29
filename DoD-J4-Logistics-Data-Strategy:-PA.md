@@ -34,6 +34,8 @@
 | [Acronym ](https://docs.google.com/spreadsheets/d/1nqTW9i0u4kzikD7j9XIXt4uPx_qxClHmFi8MypLDk2o/edit#gid=0) | & DoD Terms|
 | [Research Questions](https://docs.google.com/document/d/1qtAwj45imn0zrt8wvpvRZxd9PZCzxj_z4_PK749lqFE/edit#heading=h.kxmdrxi6tzwb) | Running Notes |
 | [Research Plan](https://docs.google.com/document/d/1LHV1alyIsWhWz6IiygRHwWVjrhxxI2K81SIG46LJreo/edit#heading=h.b5cerdvefhac) | R Plan |
+| [Data Standards](https://docs.google.com/document/d/1GYmnS_czV8ldT534lwI5QJvrksa1Y7uNyZ85O-er1mI/edit#heading=h.itu1cjrd24pp) | Shared by Edwin Torres |
+
 
 ## **Team Building**
 
