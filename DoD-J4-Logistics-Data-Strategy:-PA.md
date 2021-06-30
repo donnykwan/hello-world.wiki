@@ -20,6 +20,7 @@
 | --- |---|
 | [Partners_18F Meeting Notes](https://docs.google.com/document/d/1kSezyJMBpUZ-TtxKGJWF8yu7Huc0FBnAlGvIERLNUTY/edit#heading=h.cduaqq384eqn) | On going notes|
 | [Listen-in Meeting Notes](https://docs.google.com/document/d/1botKL4kigneuKR-CUSIe3zrF4redZn6jshfcf0Vr2oc/edit)| We just listen|
+| [18F & JAIC](https://docs.google.com/document/d/1_7KSUYkofuasU3ovtWSH-UpR2TDXZgG3BOr3hYZgk70/edit#heading=h.cqrusvur1oo4)| JAIC |
 | [Background Materials G folder](https://drive.google.com/drive/u/0/folders/1MI-7wIo-LOKnpyBsFIDpe56ePR_iCy9V)| Background Info|
 | [Project G folder](https://drive.google.com/drive/u/0/folders/1EPToy5tl300B3qTVLZUFH5M_OanLIbFV) | Google folder|
 | [Project SoW]( https://docs.google.com/document/d/1WeOr8z55yP5HSziyi5LaoeXO0xIHH3eMU2jBpRqbe2c/edit) |The Deliverables|
