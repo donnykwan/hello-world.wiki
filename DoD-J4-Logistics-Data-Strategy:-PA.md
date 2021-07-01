@@ -62,4 +62,5 @@
 | [JAIC-CIO](https://dodcio.defense.gov/About-DoD-CIO/Organization/JAIC/)| CIO office|
 | [JAIC](https://www.ai.mil/)| AI for military |
 | [Presidential Document on AI](https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence)| US leadership in AI|
+| [Hicks on New AI Initiative](https://www.defense.gov/Explore/News/Article/Article/2667212/hicks-announces-new-artificial-intelligence-initiative/)| Deputy Defense Secretary K Hicks|
 
