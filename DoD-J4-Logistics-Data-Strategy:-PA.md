@@ -47,6 +47,8 @@
 |[Team Charter](https://docs.google.com/document/d/1DH3Ra-JGPAkQiFujhXXA4ogONaKkxt0YzpNRnFMu-CI/edit# )|Team Collaboration|
 |[Team Bios](https://docs.google.com/document/d/1s8G2R4pBkT-UmCGs4kC54YzhC5Hm-Ti6YZpzfJMV-SY/edit)| About the Team |
 |[Team Health]( )| How the team is doing?|
+|[Security Clearance](https://handbook.tts.gsa.gov/top-secret/)|If we need a TS/SCI|
+
 <!-- |[Retro] )|Retrospective| -->
 
 ## **External Partner Websites**
