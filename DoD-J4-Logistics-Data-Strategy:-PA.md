@@ -68,3 +68,4 @@
 | [Hicks on New AI Initiative](https://www.defense.gov/Explore/News/Article/Article/2667212/hicks-announces-new-artificial-intelligence-initiative/)| Deputy Defense Secretary K Hicks|
 | [Advana](https://advana.data.mil/)| ADVanced ANAlytics|
 | [Joint All Domain Command and Control Data Enterprise Convergence](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/JADC2_DEC_Initial_Steps_final%20v2.pdf&action=default) |Initial Steps|
+|[DoD Digital Modernization Strategy](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/DOD-DIGITAL-MODERNIZATION-STRATEGY-2019.PDF&action=default)|2019|
