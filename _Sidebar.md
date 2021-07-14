@@ -32,6 +32,7 @@
 * [DHS AI strategy](https://www.dhs.gov/sites/default/files/publications/dhs_ai_strategy.pdf)
 * [Intro to Cloud Computing](https://docs.google.com/presentation/d/1bKcND-R2BTcOiZQH-A0cvgfrCBWph7-Uq-LGlKM1sBs/edit#slide=id.g46c8ba97d9_0_283)
 * [GSA Federal Cloud Strategy ](https://drive.google.com/drive/folders/1xXS-XphCIOnLX7HSViuQlIiEq75n6qAO)
+* [Accessing DoD Systems](https://handbook.tts.gsa.gov/accessing-dod-systems/#certificate-errors)
 
 
 **Documentation**
