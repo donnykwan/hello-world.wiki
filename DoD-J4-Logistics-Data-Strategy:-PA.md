@@ -71,3 +71,4 @@
 | [Joint All Domain Command and Control Data Enterprise Convergence](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/JADC2_DEC_Initial_Steps_final%20v2.pdf&action=default) |Initial Steps|
 |[DoD Digital Modernization Strategy](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/DOD-DIGITAL-MODERNIZATION-STRATEGY-2019.PDF&action=default)|2019|
 |[DoD Software Acquisition & Pratices](https://innovation.defense.gov/software/)|SWAP|
+|[Logistics Processes and Logistics Systems Gap Analysis](https://drive.google.com/file/d/0B-nRsJ1zNOM6aWtSTDFCMzc1am1wZXkxRkJKdUk1OVJDM2Fn/view?resourcekey=0-wdCHLrm4OovJniGfeepbzQ)|Marine Logistics Group|
