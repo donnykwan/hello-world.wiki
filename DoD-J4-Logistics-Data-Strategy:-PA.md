@@ -73,4 +73,4 @@
 |[DoD Digital Modernization Strategy](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/DOD-DIGITAL-MODERNIZATION-STRATEGY-2019.PDF&action=default)|2019|
 |[DoD Software Acquisition & Pratices](https://innovation.defense.gov/software/)|SWAP|
 |[Logistics Processes and Logistics Systems Gap Analysis](https://drive.google.com/file/d/0B-nRsJ1zNOM6aWtSTDFCMzc1am1wZXkxRkJKdUk1OVJDM2Fn/view?resourcekey=0-wdCHLrm4OovJniGfeepbzQ)|Marine Logistics Group|
-|[Military Ranks](https://drive.google.com/drive/u/0/folders/1MI-7wIo-LOKnpyBsFIDpe56ePR_iCy9V)| Yes Sir|
+|[Military Ranks](https://drive.google.com/file/d/1ReEuwm_tK9XZ2Rm9NsMpmpEBnp1WV2e0/view?usp=sharing)| Yes Sir|
