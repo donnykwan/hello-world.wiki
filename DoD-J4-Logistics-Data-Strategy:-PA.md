@@ -14,6 +14,7 @@
 |[Partner Kick Off 18F](https://docs.google.com/presentation/d/1u99rs0Td86mJHIHVk4yopZ9O7eTwuA6lp3Xu400P7Jg/edit#slide=id.g5b86dd7d66_2_0)|06/21/21|
 |[Partner Kick off J4](https://drive.google.com/file/d/1qPuKvxPe64PJkgXnveLZUUB6LtB7B7VC/view?usp=sharing)|06/22/21|
 |[J4 Schedule/Milestone Doc](https://drive.google.com/drive/u/0/folders/1rgOUHwB2GqFubmKN3zC16ZbwGJOA9Kqi)| J4's Deliverables Expectation|
+| [Schedule on G Sheet](https://docs.google.com/spreadsheets/d/1bQnPjwRv81J1UsOxoRoaW3egJsaYUZRnEcJBfYJsVtk/edit#gid=0)|For J4 Stakeholders|
 
 ## **Product Management**
 
@@ -30,7 +31,7 @@
 | [Risk and Mitigation](https://docs.google.com/spreadsheets/d/1xgIp2rGr6oGT3UxewXzjlvWx7mEB5rYP3BcMDASAws4/edit#gid=0) | Risks |
 | [Mural](https://app.mural.co/t/gsa6/r/1624996234139)|Schedules, Persona, Team Health etc|
 | [Home Base Doc](https://docs.google.com/spreadsheets/d/14tA7SwvsvNS3CAc4-s8KiVMnLqM5qb67WPmJuICOHd0/edit#gid=0)| List of all docs|
-| [Schedule on G Sheet](https://docs.google.com/spreadsheets/d/1bQnPjwRv81J1UsOxoRoaW3egJsaYUZRnEcJBfYJsVtk/edit#gid=0)|For J4 Stakeholders|
+
 
 ## **Research**
 
