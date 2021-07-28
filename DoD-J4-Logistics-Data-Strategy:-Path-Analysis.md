@@ -5,6 +5,8 @@
 |Project|[#1465](https://tock.18f.gov)|
 |[Weekly Ship](https://docs.google.com/document/d/1aMMfGbBhgXW6EW4wHkoLTF60sZqJ0ETKNODpS7xjHBs/edit#)| Email by EOB Friday | 
 
+## **Project Focus**
+**How do we move the JLEnt into Alignment with JADC2, DoD Data Strategy and the JCCL as a Data Centric Operational Arm of the DoD?**
 
 ## **PA Milestones**
 
