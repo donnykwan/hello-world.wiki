@@ -72,7 +72,8 @@
 | [JAIC](https://www.ai.mil/) , [Org Chart](https://drive.google.com/file/d/1K-CwEr-y96lnPcyATkGC06byLCm3KN9j/view?usp=sharing)| AI for military, Org Chart |
 | [Presidential Document on AI](https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence)| US leadership in AI|
 | [Hicks on New AI Initiative](https://www.defense.gov/Explore/News/Article/Article/2667212/hicks-announces-new-artificial-intelligence-initiative/)| Deputy Defense Secretary K Hicks|
-| [Advana](https://advana.data.mil/)| ADVanced ANAlytics|
+| [Advana website](https://advana.data.mil/)| ADVanced ANAlytics|
+| [Advana](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame2.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/Advana%20Vision%20and%20Roadmap_2PAGES_v02272020%20(2).pdf&action=default)|  Strategy and Roadmap|
 | [Joint All Domain Command and Control Data Enterprise Convergence](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/JADC2_DEC_Initial_Steps_final%20v2.pdf&action=default) |Initial Steps|
 |[DoD Digital Modernization Strategy](https://intelshare.intelink.gov/sites/Joint_Staff/J4/_layouts/15/WopiFrame.aspx?sourcedoc=/sites/Joint_Staff/J4/Event/Background%20Material/DOD-DIGITAL-MODERNIZATION-STRATEGY-2019.PDF&action=default)|2019|
 |[DoD Software Acquisition & Pratices](https://innovation.defense.gov/software/)|SWAP|
