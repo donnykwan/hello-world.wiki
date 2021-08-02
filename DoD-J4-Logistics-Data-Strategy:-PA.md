@@ -15,6 +15,7 @@
 |[Internal Kick off](https://docs.google.com/document/d/13gtjSJ7Gp5mOCj00tqbsTU8Fm5ULA_EvkfdzxWMYx3U/edit# )|06/14/21 |
 |[Partner Kick Off 18F](https://docs.google.com/presentation/d/1u99rs0Td86mJHIHVk4yopZ9O7eTwuA6lp3Xu400P7Jg/edit#slide=id.g5b86dd7d66_2_0)|06/21/21|
 |[Partner Kick off J4](https://drive.google.com/file/d/1qPuKvxPe64PJkgXnveLZUUB6LtB7B7VC/view?usp=sharing)|06/22/21|
+|[Mid-Point](https://docs.google.com/presentation/d/1dhSpxO8K6arpyzChfauLCre4Kd0wSFNHCnfNU91oF3o/edit?usp=sharing)|08/11/21|
 |[J4 Schedule/Milestone Doc](https://drive.google.com/drive/u/0/folders/1rgOUHwB2GqFubmKN3zC16ZbwGJOA9Kqi)| J4's Deliverables Expectation|
 | [Schedule on G Sheet](https://docs.google.com/spreadsheets/d/1bQnPjwRv81J1UsOxoRoaW3egJsaYUZRnEcJBfYJsVtk/edit#gid=0)|For J4 Stakeholders|
 
