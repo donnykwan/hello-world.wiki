@@ -1,7 +1,7 @@
 **Projects**
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
-* [DoD J4 Logistics Data Strategy:PA](https://github.com/donnykwan/hello-world/wiki/DoD-J4-Logistics-Data-Strategy:-PA)
+* [DoD J4 Joint Logistics Data Strategy:PA](https://github.com/donnykwan/hello-world/wiki/DoD-J4-Logistics-Data-Strategy:-PA)
 * [AO US Courts: PA & E&I](https://github.com/donnykwan/hello-world/wiki/AO-US-Courts-Project)
 
 **18F Product Management**
