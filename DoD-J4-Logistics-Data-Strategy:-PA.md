@@ -46,6 +46,7 @@
 | [Research Plan](https://docs.google.com/document/d/1LHV1alyIsWhWz6IiygRHwWVjrhxxI2K81SIG46LJreo/edit#heading=h.b5cerdvefhac) | R Plan |
 | [Data Standards](https://docs.google.com/document/d/1GYmnS_czV8ldT534lwI5QJvrksa1Y7uNyZ85O-er1mI/edit#heading=h.itu1cjrd24pp) | Shared by Edwin Torres |
 |Synthesis [Dave's](https://app.mural.co/t/gsa6/m/gsa6/1625767587923/1bbef63737bc9a9e8625daa0a66ac3f856dcc4a9?sender=u60474e7c6c467778c0806251) [Boon's](https://docs.google.com/spreadsheets/d/1CZAceBirgFLNWHgAYvPNhz7Wz-bzWkLs2i9-dl2_zzs/edit#gid=0)| Part 1, Part 2|
+|[PA Brainstorm](https://app.mural.co/t/gsa6/m/gsa6/1628004688466/a1801751492d2ab8ae545eedd365444fddf9902f?sender=u60474e7c6c467778c0806251)|Let's plan the strategy|
 
 
 ## **Team Building**
