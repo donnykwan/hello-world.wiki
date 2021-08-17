@@ -18,6 +18,7 @@
 |[Mid-Point](https://docs.google.com/presentation/d/1dhSpxO8K6arpyzChfauLCre4Kd0wSFNHCnfNU91oF3o/edit?usp=sharing)|08/11/21|
 |[J4 Schedule/Milestone Doc](https://drive.google.com/drive/u/0/folders/1rgOUHwB2GqFubmKN3zC16ZbwGJOA9Kqi)| J4's Deliverables Expectation|
 | [Schedule on G Sheet](https://docs.google.com/spreadsheets/d/1bQnPjwRv81J1UsOxoRoaW3egJsaYUZRnEcJBfYJsVtk/edit#gid=0)|For J4 Stakeholders|
+| Final PA Paper [FishBone](https://app.mural.co/t/gsa6/m/gsa6/1629233721409/e688e241f9333310ac71b29211cb913503ffd128), [Paper](https://docs.google.com/document/d/1vwNPoYuvtBNiMOmf76kQ4K8YAkvZPd_Kw9M59uz1xUA/edit#)| August 31, September 10/13|
 
 ## **Product Management**
 
