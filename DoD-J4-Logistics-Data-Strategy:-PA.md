@@ -19,7 +19,7 @@
 |[Mid-Point](https://docs.google.com/presentation/d/1dhSpxO8K6arpyzChfauLCre4Kd0wSFNHCnfNU91oF3o/edit?usp=sharing)|08/11/21|
 |[J4 Schedule/Milestone Doc](https://drive.google.com/drive/u/0/folders/1rgOUHwB2GqFubmKN3zC16ZbwGJOA9Kqi)| J4's Deliverables Expectation|
 | [Schedule on G Sheet](https://docs.google.com/spreadsheets/d/1bQnPjwRv81J1UsOxoRoaW3egJsaYUZRnEcJBfYJsVtk/edit#gid=0)|For J4 Stakeholders|
-| Final PA [Presentation](https://docs.google.com/presentation/d/1nsCkpfCE-5_-AAq2rlxQhFWnGSwQPOZw32yfHQcsAvE/edit#slide=id.ge8a6c98290_0_0), [Paper](https://docs.google.com/document/d/1zOmsxoAs3Mi4qBtOK7otm367o3n9qWQ9vjzA38mzm_A/edit#), [Paper Archieved](https://docs.google.com/document/d/1vwNPoYuvtBNiMOmf76kQ4K8YAkvZPd_Kw9M59uz1xUA/edit#)| September 15, September 22/13|
+| Final PA [Presentation](https://docs.google.com/presentation/d/1nsCkpfCE-5_-AAq2rlxQhFWnGSwQPOZw32yfHQcsAvE/edit#slide=id.ge8a6c98290_0_0), [Paper](https://docs.google.com/document/d/1zOmsxoAs3Mi4qBtOK7otm367o3n9qWQ9vjzA38mzm_A/edit#)| September 15, September 30 2021|
 
 ## **Product Management**
 
