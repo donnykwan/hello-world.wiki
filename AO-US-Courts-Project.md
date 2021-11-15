@@ -99,5 +99,13 @@
 |[H.R.8235 - Open Courts Act of 2020](https://www.congress.gov/bill/116th-congress/house-bill/8235/text)|The golden rules|
 |[Scaled Agile Framework](https://www.scaledagileframework.com/)|Large Scale Agile|
 |[US Courts Analysis & Report](https://www.uscourts.gov/statistics-reports/analysis-reports)| Statistics|
-[Judiciary Conference](https://www.uscourts.gov/about-federal-courts/governance-judicial-conference/about-judicial-conference)| JCUS|
-[Strategic Plan for the Federal Judiciary](https://drive.google.com/file/d/1U40bAG-TcEUWdDwVbGwdN01t9Bx5-yj-/view?usp=sharing) |Sept 2020|
+|[Judiciary Conference](https://www.uscourts.gov/about-federal-courts/governance-judicial-conference/about-judicial-conference)| JCUS|
+|[Strategic Plan for the Federal Judiciary](https://drive.google.com/file/d/1U40bAG-TcEUWdDwVbGwdN01t9Bx5-yj-/view?usp=sharing) |Sept 2020|
+
+## **Press**
+|Name | Description|
+|---|---|
+|[ACLU's letter to Congress](https://www.aclu.org/sites/default/files/field_document/2021-06-14_letter_to_congress_on_18f_report_on_pacer_and_court_records_systems.pdf) | ACLU|
+|[Bloomberg Law](https://news.bloomberglaw.com/us-law-week/federal-courts-need-new-filing-system-consultant-recommends)| Bloomberg Law review|
+|[NCSC](https://courttechbulletin.blogspot.com/2021/06/a-plan-for-federal-courts-cmecf.html)|NCSC report|
+
