@@ -50,6 +50,7 @@
 * [TTS Org](https://docs.google.com/presentation/d/1-sN16p24TUKlU64jFybzth0cVXKnMaYa5Dkp0wm3Al4/edit#slide=id.g60c56df037_0_0)
 * [18F Org](https://docs.google.com/presentation/d/189TanLPSFF9MWvNr6VdfUvhBAWBSXeoCSGD2ZXRDm3s/edit?ts=5c8b93f9#slide=id.g54b7f7db38_18_0)
 * [TTS Solution Org](https://docs.google.com/presentation/d/10Qfq1AaQh74q76Pik99kQedvshLBo0qLWZGsH-nrV0w/edit#slide=id.g36a90c50d9_0_5)
+* [Conflict is Good...kind of](https://docs.google.com/presentation/d/1y3uW7O8OTFz0M36ePh6A3O2RDnuADpOIbPvupMytKg8/edit#slide=id.g104125c5842_0_4)
 
 
 **Knowledge Base Q&A**
