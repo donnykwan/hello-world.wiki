@@ -14,7 +14,7 @@
 | Event| Date|
 | --- |---|
 |[Internal Kick off](URL)|Date |
-|[Partner Kick Off](URL)|03/23/22|
+|[Partner Kick Off](https://docs.google.com/presentation/d/1XTOlzKi1n_iC0SkIphGvLb4ZxJwhT6-7HR9frGeMly8/edit#slide=id.g5ecdbbee9e_0_0)|03/23/22|
 
 ## **Team Building**
 
