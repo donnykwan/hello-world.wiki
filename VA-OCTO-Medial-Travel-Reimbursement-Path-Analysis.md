@@ -31,6 +31,4 @@
 
 | Name | Description|
 | --- |---|
-| [Audit of
-the Beneficiary Travel
-Program](https://www.va.gov/oig/pubs/VAOIG-11-00336-292.pdf)| Office of Inspector General (OIG)|
+| [Audit of the Beneficiary Travel Program](https://www.va.gov/oig/pubs/VAOIG-11-00336-292.pdf)| Office of Inspector General (OIG)|
