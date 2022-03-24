@@ -1,7 +1,7 @@
 | Team | Tock No.|
 | --- |---|
 |Project|[#1567](https://tock.18f.gov)|
-|[Weekly Ship]( )| Email by EOB Friday | 
+|[Weekly Ship](https://docs.google.com/document/d/13FQkhOTKsMMWwk3yw47QMYjsO28Tf-yj1AeIXNjXJiA/edit# )| Email by EOB Friday | 
 |[Running Notes](https://docs.google.com/document/d/1a6Upiy3hdThDrC7UrPW-JxuijMzriytYt9zDJR05uJ8/edit#heading=h.xt4kuo821k3q)|Internal|
 |[Project G Folder](https://drive.google.com/drive/folders/1LqRTltIc_9VyNfEvfxeFzGIvgTgCyU8T) |All Project Files|
 |[Burn Rate]( )| Choose project, check rows ??|
