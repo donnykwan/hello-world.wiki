@@ -34,7 +34,6 @@
 | --- |---|
 | [Audit of the Beneficiary Travel Program](https://www.va.gov/oig/pubs/VAOIG-11-00336-292.pdf)| Office of Inspector General (OIG)|
 | [Login.gov VA implementation](https://docs.google.com/presentation/d/1MiiMcu8muVYShXIxCo7ju3bUNnDjw5i4ynJY20tnxNM/edit#slide=id.ga8e59e466b_0_3)| Details|
-| [Max.gov VA community page](https://community.max.gov/pages/viewpage.action?pageId=2163026083)|VA wiki page, login via max.gov|
 | [Jira (issue-tracking)](https://vajira.max.gov/secure/RapidBoard.jspa?rapidView=2747&projectKey=BTSSS&view=planning.nodetail&selectedIssue=BTSSS-1213&issueLimit=100) | This Jira link houses the change requests in priority order submitted by the business.|
 |[BTSSS Confluence Homepage](https://community.max.gov/pages/viewpage.action?pageId=2163026083)|This is the Confluence homepage that houses the individual wiki pages.|
 |[BTSSS Technical Specifications](https://community.max.gov/display/VAExternal/BTSSS+Technical+Specifications)|This contains the solution architecture documentation BTSSS is comprised of, including design documentation.|
