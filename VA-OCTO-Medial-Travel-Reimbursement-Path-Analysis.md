@@ -23,7 +23,7 @@
 
 | Name | Description|
 | --- |---|
-|[Team Charter](TBD )|Team Collaboration|
+|[Team Charter](https://docs.google.com/document/d/1RnMexTM0SGU_vN1g8M4g05lrYuPx_V-mB8s__cFL2n8/edit#heading=h.jl3j4vv7aq89 )|Team Collaboration|
 |[Team Bios](TBD)| About the Team |
 |[Team Health](TBD)| How the team is doing?|
 
