@@ -2,6 +2,7 @@
 | --- |---|
 |Project|[#1567](https://tock.18f.gov)|
 |[Weekly Ship](https://docs.google.com/document/d/13FQkhOTKsMMWwk3yw47QMYjsO28Tf-yj1AeIXNjXJiA/edit# )| Email by EOB Friday | 
+|[TTS Team Metrics Tracking](https://docs.google.com/document/d/16wrP-k0bcq8Rw9UfyrXwirjX090kEwL3Frx6RnYcXco/edit) | To be filled in by EOB Friday|
 |[Running Notes](https://docs.google.com/document/d/1a6Upiy3hdThDrC7UrPW-JxuijMzriytYt9zDJR05uJ8/edit#heading=h.xt4kuo821k3q)|Internal|
 |[Project G Folder](https://drive.google.com/drive/folders/1LqRTltIc_9VyNfEvfxeFzGIvgTgCyU8T) |All Project Files|
 |[Burn Rate]( )| Choose project, check rows ??|
@@ -32,6 +33,7 @@
 
 | Name | Description|
 | --- |---|
+| [18F Research Summary](https://docs.google.com/document/d/16wrP-k0bcq8Rw9UfyrXwirjX090kEwL3Frx6RnYcXco/edit) | Document what we learnt|
 | [Audit of the Beneficiary Travel Program](https://www.va.gov/oig/pubs/VAOIG-11-00336-292.pdf)| Office of Inspector General (OIG)|
 | [Login.gov VA implementation](https://docs.google.com/presentation/d/1MiiMcu8muVYShXIxCo7ju3bUNnDjw5i4ynJY20tnxNM/edit#slide=id.ga8e59e466b_0_3)| Details|
 | [Jira (issue-tracking)](https://vajira.max.gov/secure/RapidBoard.jspa?rapidView=2747&projectKey=BTSSS&view=planning.nodetail&selectedIssue=BTSSS-1213&issueLimit=100) | This Jira link houses the change requests in priority order submitted by the business.|
