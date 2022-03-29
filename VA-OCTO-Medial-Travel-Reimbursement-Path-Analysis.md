@@ -2,7 +2,7 @@
 | --- |---|
 |Project|[#1567](https://tock.18f.gov)|
 |[Weekly Ship](https://docs.google.com/document/d/13FQkhOTKsMMWwk3yw47QMYjsO28Tf-yj1AeIXNjXJiA/edit# )| Email by EOB Friday | 
-|[TTS Team Metrics Tracking](https://docs.google.com/document/d/16wrP-k0bcq8Rw9UfyrXwirjX090kEwL3Frx6RnYcXco/edit) | To be filled in by EOB Friday|
+|[TTS Team Metrics Tracking---](https://docs.google.com/document/d/16wrP-k0bcq8Rw9UfyrXwirjX090kEwL3Frx6RnYcXco/edit) [Readme](https://docs.google.com/document/d/1MHPWnVgfFjiioZuyZN9RsGqibz7vS64Uxlc7DZ8YL5A/edit) | To be filled in by EOB Friday---Readme|
 |[Running Notes](https://docs.google.com/document/d/1a6Upiy3hdThDrC7UrPW-JxuijMzriytYt9zDJR05uJ8/edit#heading=h.xt4kuo821k3q)|Internal|
 |[Project G Folder](https://drive.google.com/drive/folders/1LqRTltIc_9VyNfEvfxeFzGIvgTgCyU8T) |All Project Files|
 |[Burn Rate]( )| Choose project, check rows ??|
