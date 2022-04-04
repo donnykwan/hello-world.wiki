@@ -20,6 +20,7 @@
 |[Project Plan](https://docs.google.com/spreadsheets/d/1WbLGz2tOA5CI_e_d6WpVm1CdH5GCrZB9-eC7sTqYtTE/edit#gid=0)| on G Sheet |
 |[Research Plan](https://docs.google.com/document/d/1jwHPsB6X1ciqRh9vzae49Gtg8bMINcM8rYpnkzQo9ew/edit#heading=h.r9nbj795zr0k)| User Research|
 |[Interview Note](https://docs.google.com/document/d/1CMrXf4PgWPG6_j8fPfvlVO4KPCGPSs-uXP_C8wMw61Q/edit)| Interview Note|
+|[Interview Schedule ](https://docs.google.com/spreadsheets/d/1CEPwYF5QXs-DYIiQth227hh3_IaI_Ip1E9R4yQpFkfU/edit#gid=0)| Interview Schedule|
 
 ## **Team Building**
 
