@@ -19,6 +19,7 @@
 |[Kickoff Mural Exercise](https://app.mural.co/t/gsa6/m/gsa6/1647890666691/c951669e35993cebfc264089a2cd7659df041ce4?sender=u60474e7c6c467778c0806251)-- [Summary](https://docs.google.com/document/d/1unhPgkAz7CJM698ZqPIpftqnPUvcHhWKk5bM1h6-owU/edit#heading=h.row7suxkbxfm)|Part of the Partner Kick off meeting--Summary|
 |[Project Plan](https://docs.google.com/spreadsheets/d/1WbLGz2tOA5CI_e_d6WpVm1CdH5GCrZB9-eC7sTqYtTE/edit#gid=0)| on G Sheet |
 |[Research Plan](https://docs.google.com/document/d/1jwHPsB6X1ciqRh9vzae49Gtg8bMINcM8rYpnkzQo9ew/edit#heading=h.r9nbj795zr0k)| User Research|
+|[Interview Note](https://docs.google.com/document/d/1CMrXf4PgWPG6_j8fPfvlVO4KPCGPSs-uXP_C8wMw61Q/edit)| Interview Note|
 
 ## **Team Building**
 
