@@ -25,7 +25,7 @@
 
 | Name | Description|
 | --- |---|
-|[Team Charter](https://docs.google.com/document/d/1RnMexTM0SGU_vN1g8M4g05lrYuPx_V-mB8s__cFL2n8/edit#heading=h.jl3j4vv7aq89 ) ---[Roles and Responsibilities](https://docs.google.com/document/d/1RnMexTM0SGU_vN1g8M4g05lrYuPx_V-mB8s__cFL2n8/edit#heading=h.jl3j4vv7aq89)|Team Collaboration---R&R Mural|
+|[Team Charter](https://docs.google.com/document/d/1RnMexTM0SGU_vN1g8M4g05lrYuPx_V-mB8s__cFL2n8/edit#heading=h.jl3j4vv7aq89 ) ---[Roles and Responsibilities](https://app.mural.co/t/gsa6/m/gsa6/1648484602699/ff8fb3560528e723a6f56bed26ae9615f1f92297?sender=u60474e7c6c467778c0806251)|Team Collaboration---R&R Mural|
 |[Team Bios](TBD)| About the Team |
 |[Team Health](TBD)| How the team is doing?|
 
