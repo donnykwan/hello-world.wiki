@@ -2,7 +2,6 @@
 | --- |---|
 |Project|[#1567](https://tock.18f.gov)|
 |[Weekly Ship](https://docs.google.com/document/d/13FQkhOTKsMMWwk3yw47QMYjsO28Tf-yj1AeIXNjXJiA/edit# )| Email by EOB Friday | 
-|[VA-18F Weekly Meeting ](https://docs.google.com/document/d/13FQkhOTKsMMWwk3yw47QMYjsO28Tf-yj1AeIXNjXJiA/edit#bookmark=id.5ijih3inosre)| Minutes|
 |[TTS Team Metrics Tracking---](https://docs.google.com/spreadsheets/d/1HQRDvbfiT1InzrRyNT0HXkoC2MfPU3bPfFrQh8DL-Q0/edit#gid=1249449038&fvid=1927202087) [Readme](https://docs.google.com/document/d/1MHPWnVgfFjiioZuyZN9RsGqibz7vS64Uxlc7DZ8YL5A/edit) | To be filled in by EOB Friday---Readme|
 |[Running Notes](https://docs.google.com/document/d/1a6Upiy3hdThDrC7UrPW-JxuijMzriytYt9zDJR05uJ8/edit#heading=h.xt4kuo821k3q)|Internal|
 |[Project G Folder](https://drive.google.com/drive/folders/1LqRTltIc_9VyNfEvfxeFzGIvgTgCyU8T) |All Project Files|
