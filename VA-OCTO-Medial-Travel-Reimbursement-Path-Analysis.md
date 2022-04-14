@@ -45,3 +45,10 @@
 |[BTSSS Technical Specifications](https://community.max.gov/display/VAExternal/BTSSS+Technical+Specifications)|This contains the solution architecture documentation BTSSS is comprised of, including design documentation.|
 |[BTSSS Requirements](https://community.max.gov/display/VAExternal/BTSSS+Requirements)|This page captures the requirement specification documents (RSDs) in support of BTSSS|
 |[BTSSS – Claims Lifecycle](https://community.max.gov/display/VAExternal/BTSSS+-+Claims+Lifecycle)|This particular document contains a process flow of the claim lifecycle.|
+
+
+## **VA Desktop login**
+
+| Name | Description|
+| --- |---|
+| [VA Citrix login URL](https://citrixaccess.va.gov/vpn/index_citrix_splash.html)| You need the VA PIC card|
