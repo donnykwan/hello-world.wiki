@@ -36,6 +36,8 @@
 | Name | Description|
 | --- |---|
 | [18F Research Summary](https://docs.google.com/document/d/16wrP-k0bcq8Rw9UfyrXwirjX090kEwL3Frx6RnYcXco/edit) | Document what we learnt|
+| [Questionnaire Responses](https://docs.google.com/document/d/1tFCLsGH-iycm1-c_0aUigxMSqIXs10fYpWWb1PFdIUw/edit)| BTSSS Q&A|
+|[VA Lighthouse API (https://developer.va.gov/)| VA API Platform|
 | [VA Github Project Summary](https://github.com/department-of-veterans-affairs/va.gov-team/blob/master/products/health-care/beneficiary-travel/README.md)| OCTO's Github|
 | [~~The Beneficiary Travel Program, Special Mode of Transportation Eligibility and Payment Controls, May 2018~~](https://www.va.gov/oig/pubs/VAOIG-15-00022-139.pdf)|Office of Inspector General (OIG), Read the research summary instead|  
 | [Audit of the Beneficiary Travel Program, Feb 2013](https://www.va.gov/oig/pubs/VAOIG-11-00336-292.pdf)| Office of Inspector General (OIG)|
