@@ -21,6 +21,7 @@
 |[Project Plan](https://docs.google.com/spreadsheets/d/1WbLGz2tOA5CI_e_d6WpVm1CdH5GCrZB9-eC7sTqYtTE/edit#gid=0)| on G Sheet |
 |[Research Plan](https://docs.google.com/document/d/1jwHPsB6X1ciqRh9vzae49Gtg8bMINcM8rYpnkzQo9ew/edit#heading=h.r9nbj795zr0k)| User Research|
 |[Interview Folder](https://drive.google.com/drive/u/0/folders/1rX3lEPk2tSosp8UwLbJnjA43xoLOfWTQ)|G folder has all the interview records|
+|[Interview Debrief Mural](https://app.mural.co/t/gsa6/m/gsa6/1649969956497/ae789cb39f5ebe59fe1081b562d28ba49c4078ac?sender=u60474e7c6c467778c0806251)|Interview Debrief|
 |[Misc Interview Note](https://docs.google.com/document/d/1CMrXf4PgWPG6_j8fPfvlVO4KPCGPSs-uXP_C8wMw61Q/edit)| Informal Interview/demo Note|
 |[Interview Schedule ](https://docs.google.com/spreadsheets/d/1CEPwYF5QXs-DYIiQth227hh3_IaI_Ip1E9R4yQpFkfU/edit#gid=0)| Interview Schedule|
 
