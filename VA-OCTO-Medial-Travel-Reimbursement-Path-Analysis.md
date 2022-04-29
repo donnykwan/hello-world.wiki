@@ -51,7 +51,7 @@
 |[BTSSS Technical Specifications](https://community.max.gov/display/VAExternal/BTSSS+Technical+Specifications)|This contains the solution architecture documentation BTSSS is comprised of, including design documentation.|
 |[BTSSS Requirements](https://community.max.gov/display/VAExternal/BTSSS+Requirements)|This page captures the requirement specification documents (RSDs) in support of BTSSS|
 |[BTSSS – Claims Lifecycle](https://community.max.gov/display/VAExternal/BTSSS+-+Claims+Lifecycle)|This particular document contains a process flow of the claim lifecycle.|
-
+|[Org Chart 1](https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1642111298247/504cfa1e56d8b2f8a8802d5fce31ca6385cb403f?sender=u6dc0089f47217d1b2f098701)--[Org Chart 2](https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1646332884565/c26293761c21a2c1683eef3308382590aca17609?sender=u67c976a7b665e986200b6130)|Org Chart 1 &2|
 
 ## **VA Desktop login**
 
