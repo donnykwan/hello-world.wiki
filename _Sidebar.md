@@ -8,7 +8,7 @@
 **18F Product Management**
 
 * [Team Lead Toolbox](https://github.com/18F/Project-Leadership-Collective/wiki/Project-lead-toolbox)
-* [Team Lead Doc](https://docs.google.com/document/d/1msz9Qw64Vz3_wCz5UqJWjpVJ6I3bmieiYMuheip33HI/edit#)
+* [Team Lead 18F Howto](https://handbook.tts.gsa.gov/18f/projects-partners/leading-projects/)
 * [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
