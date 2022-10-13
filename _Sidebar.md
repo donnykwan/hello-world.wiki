@@ -48,7 +48,7 @@
 
 * [Self Assessment](https://docs.google.com/spreadsheets/d/1cjX1j0EGvQ87OOC5PBNHgTGXnwirqm5fIhkc7IscCu8/edit#gid=881067878)
 * [Building Distributed Team](https://18f.gsa.gov/2021/01/12/building-distributed-teams/)
-* [TTS Org](https://docs.google.com/presentation/d/1-sN16p24TUKlU64jFybzth0cVXKnMaYa5Dkp0wm3Al4/edit#slide=id.g60c56df037_0_0)
+* [TTS Org](https://docs.google.com/presentation/d/1Yq5w9WoiDBqGzY4DNEe0SCSXcog8n3k0wnNUKQahr-o/edit#slide=id.g1415235640b_0_121)
 * [18F Org](https://docs.google.com/presentation/d/189TanLPSFF9MWvNr6VdfUvhBAWBSXeoCSGD2ZXRDm3s/edit?ts=5c8b93f9#slide=id.g54b7f7db38_18_0)
 * [TTS Solution Org](https://docs.google.com/presentation/d/10Qfq1AaQh74q76Pik99kQedvshLBo0qLWZGsH-nrV0w/edit#slide=id.g36a90c50d9_0_5)
 * [Conflict is Good...kind of](https://docs.google.com/presentation/d/1y3uW7O8OTFz0M36ePh6A3O2RDnuADpOIbPvupMytKg8/edit#slide=id.g104125c5842_0_4)
