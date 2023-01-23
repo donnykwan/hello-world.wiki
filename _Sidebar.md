@@ -10,7 +10,6 @@
 * [?Team Lead Toolbox ?](https://github.com/18F/Project-Leadership-Collective/wiki/Project-lead-toolbox)
 * [Team Lead 18F Howto](https://handbook.tts.gsa.gov/18f/projects-partners/leading-projects/)
 * [Successful 18F Project Teams](https://handbook.tts.gsa.gov/18f/projects-partners/project-teams/)
-* [Product Chapter Trello](https://trello.com/b/KzUA0Gdg/product-chapter-work)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
 * [18F G Drive](https://drive.google.com/drive/u/0/folders/0B84F26FpUP0lR1B2VVNGSi1MMVk)
 * [The Right Way to Present your Business Case](https://github.com/donnykwan/hello-world/wiki/The-Right-Way-to-Present-Your-Business-Case)
