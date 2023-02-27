@@ -1,3 +1,3 @@
 | Team Task | Remarks|
 | --- |---|
-|Project|[#1721](https://tock.18f.gov) Tock #|
+|Project|Tock [#1721](https://tock.18f.gov)|
