@@ -6,7 +6,7 @@
 
 
 ## **Team Tool**
-| Event| Date|
+| Tool| URL|
 | --- |---|
 |Running Notes| [Notes](https://docs.google.com/document/d/1FTyKuM6F43Bnu1yg9RgxdnEeMXjpmJE0yUDgIfciRZo/edit#)|
 |Knowledge Management | [Q&A](https://docs.google.com/spreadsheets/d/1_203qqxL_pKXRX4EUuWncoB9MhhItELi_whnnxuII8g/edit#gid=482792579&fvid=1487446047)|
@@ -14,3 +14,10 @@
 |Trello| [Sprint Tasks](https://trello.com/b/efft4jsB/18f-doj-crt-icm)|
 
  
+## **Research**
+| Item| Description|
+| --- |---|
+|Phase 1 | [Path Analysis Report](https://drive.google.com/drive/folders/1M0ULziO1fPSoO58DrcEn7w1J2AFbII--)|
+|Phase 1| [Path Analysis Research Notes]( https://docs.google.com/spreadsheets/d/19R1FugHPTAIuYFjtJkDs7aSgCSKiEWAsog4hG7e_Z9k/edit#gid=1243975948)|
+|Phase 1| [Market Research Demo Findings](https://docs.google.com/document/d/1YLA68NRDXgeXuspMaeWhyJOuXh7NpQ7nwhiXi7oUY8A/edit#)|
+|RFQ Template|[TTS FAS](https://docs.google.com/document/d/1Aw0DK0iPH3AIFS6y-Yt_vjxS72qcHKKq0F5F6AczNLY/edit#)|
