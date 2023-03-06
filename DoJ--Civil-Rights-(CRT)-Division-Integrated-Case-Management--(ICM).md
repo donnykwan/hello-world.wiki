@@ -21,6 +21,7 @@
 |Trello| [Sprint Tasks](https://trello.com/b/efft4jsB/18f-doj-crt-icm)|
 |Doc Google Drive|[All Doc](https://drive.google.com/drive/folders/1CBzKMXJeZP3x8-dMuSqLMUuNNX_5OVLQ)|
 |Project Timeline|[Mural timeline](https://app.mural.co/t/gsa6/m/gsa6/1675115108813/a9787f1b8513ce0e776f229864d37e0a2cd0ee4b?sender=u60474e7c6c467778c0806251)|
+|Team Charter| [Phase 2 TC](https://docs.google.com/document/d/1YB9-NQX4QoNt6k84cNblT9yVPCazQrLSC9_V5qFtaV0/edit)|
 
 ## **Product Manager Tool**
 | Item| Description|
