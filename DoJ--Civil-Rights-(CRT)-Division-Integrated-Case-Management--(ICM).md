@@ -29,6 +29,7 @@
 | --- |---|
 | PM Working Deck| [Brainstorm](https://docs.google.com/presentation/d/1x9q2dUPiceWdQtdQwR3j-x_PLeCD1beHPHEJrTfHBr0/edit#slide=id.g1f23a8e81a2_0_0)|
 | Stakeholders| [Who's who](https://app.mural.co/t/gsa6/m/gsa6/1674854805301/ecd7070dedd35316481ee3cbe004bcc4a43ba662?sender=u60474e7c6c467778c0806251)|
+| Data Design Team| [doc](https://docs.google.com/document/d/1vzmcNsqo5P3kBGhFRCHcqQe0AiBlxR4sSmCtX00Hcqg/edit#heading=h.mkvoqh8x5pl3)|
 
 
 ## **Research**
