@@ -1,14 +1,19 @@
 ## **Tock**
 | Project  | Remarks|
 | --- |---|
-|Project|Tock [#1721](https://tock.18f.gov)|
-|Project Staff| [Details](https://github.com/18F/staffing/issues/919)
+|Project| Tock [#1721](https://tock.18f.gov)|
+|Project Staff| [Details](https://github.com/18F/staffing/issues/919)|
+|18F CRT |[Overview](https://docs.google.com/document/d/1reXm11K5m4K9KJ_2o4ZHhopScQxyB2Fp0bWSVdBZdak/edit#heading=h.z7u72ip8tczh)|
 
+## **Milestones**
+| Deliverable | Description| Date |
+| --- |---|---|
+|Phase 2 (E&I) Kick-off|[ Deck](https://docs.google.com/presentation/d/1AI-VrKbLoP4lf1h4qK_RKIkkudCWSJi3uPx5sbppaSQ/edit#slide=id.g5ecdbbee9e_0_0)| Feb 8|
+| RFQ | [Functional Spec](https://docs.google.com/spreadsheets/d/1LVH06aOTYrJel9Uk251nkP8G_bz0KEYefzDAu4lHxQE/edit#gid=1624519066)|TBD|
 
 ## **Team Tool**
 | Tool| URL|
 | --- |---|
-|Phase 2 (E&I)|[Kick-off Deck](https://docs.google.com/presentation/d/1AI-VrKbLoP4lf1h4qK_RKIkkudCWSJi3uPx5sbppaSQ/edit#slide=id.g5ecdbbee9e_0_0)|
 |Running Notes| [Notes](https://docs.google.com/document/d/1FTyKuM6F43Bnu1yg9RgxdnEeMXjpmJE0yUDgIfciRZo/edit#)|
 |Knowledge Management | [Q&A](https://docs.google.com/spreadsheets/d/1_203qqxL_pKXRX4EUuWncoB9MhhItELi_whnnxuII8g/edit#gid=482792579&fvid=1487446047)|
 |Mural Room | [Mural Sticky Notes](https://app.mural.co/t/gsa6/r/1666884848014)|
@@ -16,15 +21,13 @@
 |Doc Google Drive|[All Doc](https://drive.google.com/drive/folders/1CBzKMXJeZP3x8-dMuSqLMUuNNX_5OVLQ)|
 |Project Timeline|[Mural timeline](https://app.mural.co/t/gsa6/m/gsa6/1675115108813/a9787f1b8513ce0e776f229864d37e0a2cd0ee4b?sender=u60474e7c6c467778c0806251)|
 
-
-
 ## **Product Manager Tool**
 | Item| Description|
 | --- |---|
 | PM Working Deck| [Brainstorm](https://docs.google.com/presentation/d/1x9q2dUPiceWdQtdQwR3j-x_PLeCD1beHPHEJrTfHBr0/edit#slide=id.g1f23a8e81a2_0_0)|
 | Stakeholders| [Who's who](https://app.mural.co/t/gsa6/m/gsa6/1674854805301/ecd7070dedd35316481ee3cbe004bcc4a43ba662?sender=u60474e7c6c467778c0806251)|
 
- 
+
 ## **Research**
 | Item| Description|
 | --- |---|
