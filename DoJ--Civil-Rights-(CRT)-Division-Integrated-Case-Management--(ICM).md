@@ -4,6 +4,7 @@
 |Project| Tock [#1721](https://tock.18f.gov)|
 |Project Staffing| [Details](https://github.com/18F/staffing/issues/919)|
 |18F CRT |[Overview](https://docs.google.com/document/d/1reXm11K5m4K9KJ_2o4ZHhopScQxyB2Fp0bWSVdBZdak/edit#heading=h.z7u72ip8tczh)|
+|Burn Doc| [2023](https://docs.google.com/document/d/1Pq73o3-ndLUHaexL2QGrMzqjdmZyAseD251AzsIyQUk/edit#heading=h.yp415dmxhbyw)|
 
 ## **Milestones**
 | Deliverable | Description| Date |
