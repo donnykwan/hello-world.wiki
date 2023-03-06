@@ -8,6 +8,7 @@
 ## **Team Tool**
 | Tool| URL|
 | --- |---|
+|Phase 2 (E&I)|[Kick-off Deck](https://docs.google.com/presentation/d/1AI-VrKbLoP4lf1h4qK_RKIkkudCWSJi3uPx5sbppaSQ/edit#slide=id.g5ecdbbee9e_0_0)|
 |Running Notes| [Notes](https://docs.google.com/document/d/1FTyKuM6F43Bnu1yg9RgxdnEeMXjpmJE0yUDgIfciRZo/edit#)|
 |Knowledge Management | [Q&A](https://docs.google.com/spreadsheets/d/1_203qqxL_pKXRX4EUuWncoB9MhhItELi_whnnxuII8g/edit#gid=482792579&fvid=1487446047)|
 |Mural Room | [Mural Sticky Notes](https://app.mural.co/t/gsa6/r/1666884848014)|
