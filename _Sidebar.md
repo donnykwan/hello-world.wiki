@@ -1,7 +1,7 @@
 **Projects**
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
-* [DoJ CRT (Civil Rights) ICM: E&I](https://github.com/donnykwan/hello-world/wiki/DoJ--Civil-Rights-(CRT)-Division-Integrated-Case-Management--(ICM) Note to myself 36 (44-8) and the other would be 28 (36-8)
+* [DoJ CRT (Civil Rights) ICM: E&I](https://github.com/donnykwan/hello-world/wiki/DoJ--Civil-Rights-(CRT)-Division-Integrated-Case-Management--(ICM)) 
 * [VA OCTO Medical Travel Reimbursement: PA](https://github.com/donnykwan/hello-world/wiki/VA-OCTO-Medial-Travel-Reimbursement-Path-Analysis)
 * [DoD J4 Joint Logistics Data Strategy:PA](https://github.com/donnykwan/hello-world/wiki/DoD-J4-Logistics-Data-Strategy:-PA)
 * [AO US Courts: PA & E&I](https://github.com/donnykwan/hello-world/wiki/AO-US-Courts-Project)
