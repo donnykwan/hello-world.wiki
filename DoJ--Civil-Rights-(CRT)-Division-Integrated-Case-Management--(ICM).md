@@ -17,7 +17,7 @@
 | Tool| URL|
 | --- |---|
 |Running Notes| [Notes](https://docs.google.com/document/d/1FTyKuM6F43Bnu1yg9RgxdnEeMXjpmJE0yUDgIfciRZo/edit#)|
-|Knowledge Management | [Q&A](https://docs.google.com/spreadsheets/d/1_203qqxL_pKXRX4EUuWncoB9MhhItELi_whnnxuII8g/edit#gid=482792579&fvid=1487446047)|
+|Knowledge Management | [Q&A](https://docs.google.com/spreadsheets/d/1_203qqxL_pKXRX4EUuWncoB9MhhItELi_whnnxuII8g/edit#gid=482792579&fvid=1487446047) & Artifacts Tab|
 |Mural Room | [Mural Sticky Notes](https://app.mural.co/t/gsa6/r/1666884848014)|
 |Trello| [Sprint Tasks](https://trello.com/b/efft4jsB/18f-doj-crt-icm)|
 |Doc Google Drive|[All Doc](https://drive.google.com/drive/folders/1CBzKMXJeZP3x8-dMuSqLMUuNNX_5OVLQ)|
