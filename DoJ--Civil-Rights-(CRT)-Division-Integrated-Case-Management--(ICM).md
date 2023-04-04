@@ -11,6 +11,7 @@
 | --- |---|---|
 |Phase 2 (E&I) Kick-off|[ Deck](https://docs.google.com/presentation/d/1AI-VrKbLoP4lf1h4qK_RKIkkudCWSJi3uPx5sbppaSQ/edit#slide=id.g5ecdbbee9e_0_0)| Feb 8|
 | RFQ | [Functional Spec](https://docs.google.com/spreadsheets/d/1LVH06aOTYrJel9Uk251nkP8G_bz0KEYefzDAu4lHxQE/edit#gid=1624519066)|TBD|
+| Acquisition | [Milestone](https://docs.google.com/spreadsheets/d/1pqtFJgj0spW6LO_Y9Us-kdC0MdmMP189stc2C2G9-JI/edit#gid=0)|
 | Weekly Ship| [Email](https://docs.google.com/document/d/1YWNnMd06vxuaG-9bWuexxfvSPQ6_Fy5p85YYNeJsOn8/edit#heading=h.q6ecdcraskpj) | Every Friday|
 
 ## **Team Tool**
