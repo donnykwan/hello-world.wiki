@@ -26,6 +26,7 @@
 |Team Charter| [Phase 2 TC](https://docs.google.com/document/d/1YB9-NQX4QoNt6k84cNblT9yVPCazQrLSC9_V5qFtaV0/edit)|
 |DRAFT: RFQ Evaluation Criteria|[Draft](https://docs.google.com/document/d/1gBBG4R39_XJ5IkJjoZlMZvqOMHea10ROisz5ZAnSSTU/edit#)|
 |DRAFT: CRT ICM Migration Process Plan | [Draft](https://app.mural.co/t/gsa6/m/gsa6/1679356715004/1b4e710913d1f052dea294ab0673bc50f9da620a?sender=u60474e7c6c467778c0806251)|
+|DRAFT: CRT Transition| [Guide](https://docs.google.com/document/d/10OhYSXrGAVTsYIZnYJxwb9Dl4rubUFl40z0daQbozE4/edit#)|
 
 ## **Product Manager Tool**
 | Item| Description|
