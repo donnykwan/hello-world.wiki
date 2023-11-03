@@ -56,8 +56,6 @@
 * [Building Distributed Team](https://18f.gsa.gov/2021/01/12/building-distributed-teams/)
 * [TTS Org](https://docs.google.com/presentation/d/1lQBOaHhL0XAciDshLRpxu3YxkGXc4xJU6GcZf62OtEU/edit#slide=id.g1d94a5bc383_1_10)
 * [18F Org Name](https://docs.google.com/presentation/d/189TanLPSFF9MWvNr6VdfUvhBAWBSXeoCSGD2ZXRDm3s/edit?ts=5c8b93f9#slide=id.g54b7f7db38_18_0)
-* [18F Org Division](https://docs.google.com/presentation/d/1_p8aR4bEoMR8G1zDPrMr2_VO6cjHlvTFZ-r0hGhlpuQ/edit#slide=id.gcd81649832_0_0)
-* [TTS Solution Org](https://docs.google.com/presentation/d/10Qfq1AaQh74q76Pik99kQedvshLBo0qLWZGsH-nrV0w/edit#slide=id.g36a90c50d9_0_5)
 * [Conflict is Good...kind of](https://docs.google.com/presentation/d/1y3uW7O8OTFz0M36ePh6A3O2RDnuADpOIbPvupMytKg8/edit#slide=id.g104125c5842_0_4)
 * [IT Self Service](https://corporateapps.gsa.gov/hr-links/self-service-2/)
 
