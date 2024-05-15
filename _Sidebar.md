@@ -12,7 +12,6 @@
 
 **18F Product Management**
 
-* [?Team Lead Toolbox ?](https://github.com/18F/Project-Leadership-Collective/wiki/Project-lead-toolbox)
 * [Team Lead 18F Howto](https://handbook.tts.gsa.gov/18f/projects-partners/leading-projects/)
 * [Successful 18F Project Teams](https://handbook.tts.gsa.gov/18f/projects-partners/project-teams/)
 * [18F Product Guide: Public](https://product-guide.18f.gov/)
