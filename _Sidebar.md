@@ -1,7 +1,3 @@
-**Detail TTS**
-
-[Audit and Internal Control](https://github.com/donnykwan/hello-world/wiki/Audit)
-
 **Projects**
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
