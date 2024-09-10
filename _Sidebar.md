@@ -46,6 +46,7 @@
 
 **HR**
 
+* [HR Helps Contacts by Topics](https://insite.gsa.gov/employee-resources/hr-eeo-pay-and-leave/contacts/contacts-by-topic)
 * [Self Assessment](https://docs.google.com/spreadsheets/d/1cjX1j0EGvQ87OOC5PBNHgTGXnwirqm5fIhkc7IscCu8/edit#gid=881067878)
 * [Building Distributed Team](https://18f.gsa.gov/2021/01/12/building-distributed-teams/)
 * [GSA Org](https://insite.gsa.gov/about-us/gsa-organization-chart)
