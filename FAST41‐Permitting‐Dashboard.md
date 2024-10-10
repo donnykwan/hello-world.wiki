@@ -10,7 +10,7 @@
 ## **Milestones**
 | Deliverable | Description| Date |
 | --- |---|---|
-| Internal Kick-off| |  |
+| Kick-off|Internal |[Doc](https://docs.google.com/document/d/1I6p9w8ABuUTW22Vva5eZHwwmtrh-mT-HlVsZMbnykEk/edit#heading=h.e4cfheo1pabf) |
 | RFQ |  | |
 | Acquisition | | |
 | Weekly Ship|    |
