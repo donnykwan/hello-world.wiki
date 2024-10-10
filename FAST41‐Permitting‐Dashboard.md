@@ -2,7 +2,7 @@
 | Project  | Remarks|
 | --- |---|
 |Tock | [#2087 18F / FPISC / FAST41 Dashboard,  #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)|
-|Project Staffing| [Details](https://github.com/18F/staffing/issues/1036)|
+|Project Staffing| [Github Staffing](https://github.com/18F/staffing/issues/1036)|
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
 |18F CRT |  |
 |Burn Doc|  |
