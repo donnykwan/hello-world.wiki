@@ -19,6 +19,7 @@
 ## **Team Tool**
 | Tool| URL|
 | --- |---|
+|What is FAST 41?| [URL](https://www.permits.performance.gov/documentation/fast-41-fact-sheet)|
 |Project Repro | [Internal](https://docs.google.com/document/d/1AXQIe0jdgriqFPoZjAYs0Z3RfLBy5eLuMySh_maSRps/edit) |
 |Project Qualifying|[Doc](https://docs.google.com/document/d/1Do4drxAc0OpOTtQvifZlqUSY4B_FGlc__9u5qGkBlHE/edit#heading=h.49b4vwv6taj4)|
 |Project Proposal|[Doc](https://docs.google.com/document/d/1ms-57BU2OE9GWDdP78IhBIwxWKG4zPm8YNmeKpLBAu8/edit#heading=h.76zf6g36e0b6)|
