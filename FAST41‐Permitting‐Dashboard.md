@@ -6,11 +6,12 @@
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
 |18F CRT |  |
 |Burn Doc|  |
-|Team Doc Folder| [G Drive](https://drive.google.com/drive/folders/1j7aPGR5OhB3bzZJOLJwwVA4zNSi7DTBy?usp=drive_link)|
+
 ## **Milestones**
 | Deliverable | Description| Date |
 | --- |---|---|
 | Kick-off|Internal |[Doc](https://docs.google.com/document/d/1I6p9w8ABuUTW22Vva5eZHwwmtrh-mT-HlVsZMbnykEk/edit#heading=h.e4cfheo1pabf) |
+|         |Enxternal |[Doc](https://docs.google.com/presentation/d/1iJLRQ_FPGgru2nQRA0mBJVbKeQtdyfADPOi4QJavtvk/edit#slide=id.gf5185da950_0_0) |
 | RFQ |  | |
 | Acquisition | | |
 | Weekly Ship|    |
@@ -18,13 +19,13 @@
 ## **Team Tool**
 | Tool| URL|
 | --- |---|
+|Project Repro | [Internal](https://docs.google.com/document/d/1AXQIe0jdgriqFPoZjAYs0Z3RfLBy5eLuMySh_maSRps/edit) |
+|Team Doc Folder| [G Drive](https://drive.google.com/drive/folders/1j7aPGR5OhB3bzZJOLJwwVA4zNSi7DTBy?usp=drive_link)|
+|Team Bios|[Doc](https://docs.google.com/document/d/1QHIpAGnfaS_B2zb9A4T5CQTsFA0jEeA_yrQsCEQLFiU/edit)|
 |Running Notes|  |
-|Knowledge Management | |
-|Mural Room |  |
-|Trello|   |
-|Doc Google Drive| |
+|Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
 |Project Timeline| |
-|Team Charter| |
+
  
 
 ## **Product Manager Tool**
