@@ -40,5 +40,6 @@
 ## **Research**
 | Item| Description|
 | --- |---|
-|Something|  |
+|Permitting Dashboard Website| [URL](https://www.permits.performance.gov/) |
+|Expediting permitting within the current digital landscape| [Path Analysis](https://docs.google.com/document/d/1dFBJr7Bx4H37x39rj60tHLsFA--W7SgjamOD9WjwR_U/edit)|
  
