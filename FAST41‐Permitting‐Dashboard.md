@@ -26,6 +26,7 @@
 |Team Bios|[Doc](https://docs.google.com/document/d/1QHIpAGnfaS_B2zb9A4T5CQTsFA0jEeA_yrQsCEQLFiU/edit)|
 |Running Notes| [Doc](https://docs.google.com/document/d/1v1JO0NJDlY_oB7TwSfE83mLtebH9E30jUbcoCZaQxkM/edit#heading=h.f0k3ax4x4guc) |
 |Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
+|Acquisition Question| [Internal](https://docs.google.com/document/d/1BObJLc648FCtJwVKj74t0zovv6oW87N37NhhQk81gAM/edit#heading=h.glsb0qzemq8q)| 
 |Support for Project Team|[Doc](https://docs.google.com/document/d/1RZ4x_Z-MhhOEgTTLvmfgcAXLypb2Wewqn9cbhlaBuBc/edit#heading=h.lidsxg1o5b6l)|
 |Project Timeline| |
 |Persona| |
