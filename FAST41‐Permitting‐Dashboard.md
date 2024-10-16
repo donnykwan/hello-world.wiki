@@ -25,6 +25,7 @@
 |Running Notes| [Doc](https://docs.google.com/document/d/1v1JO0NJDlY_oB7TwSfE83mLtebH9E30jUbcoCZaQxkM/edit#heading=h.f0k3ax4x4guc) |
 |Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
 |Project Timeline| |
+|Persona| |
 
  
 
