@@ -4,7 +4,6 @@
 |Tock | [#2087 18F / FPISC / FAST41 Dashboard, <br> #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)|
 |Project Staffing| [Github Staffing](https://github.com/18F/staffing/issues/1036)|
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
-|18F CRT |  |
 |Burn Doc|  |
 
 ## **Milestones**
@@ -40,12 +39,11 @@
 | --- |---|
 | PM Working Deck|   |
 | Stakeholders|   |
-| Data Design Team|  |
 
 
 ## **Research**
 | Item| Description|
 | --- |---|
 |Permitting Dashboard Website| [URL](https://www.permits.performance.gov/) |
-|Expediting permitting within the current digital landscape| [Path Analysis](https://docs.google.com/document/d/1dFBJr7Bx4H37x39rj60tHLsFA--W7SgjamOD9WjwR_U/edit)|
+|Expediting permitting within the current digital landscape| [CEQ Path Analysis](https://docs.google.com/document/d/1dFBJr7Bx4H37x39rj60tHLsFA--W7SgjamOD9WjwR_U/edit)|
  
