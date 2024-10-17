@@ -16,7 +16,7 @@
 * [The Right Way to Present your Business Case](https://github.com/donnykwan/hello-world/wiki/The-Right-Way-to-Present-Your-Business-Case)
 * [Customer Experience](https://docs.google.com/presentation/d/1YrD2W6BSNtxpUsNW1rEG44tE1fz7J7FEWgeKGkm9gfA/edit#slide=id.p)
 * [Digital Services Playbook](https://playbook.cio.gov/)
-* [De-risking Gov't Tech Guide](https://derisking-guide.18f.gov/)
+* [De-risking Gov't Tech Guide](https://guides.18f.gov/derisking-government-tech/)
 * [Our TTS Story](https://docs.google.com/presentation/d/1X-rUNGGSfO9rwHiQ7oCrETOcR-tnrul_kgZuWDV1M2I/edit#slide=id.p1)
 * [DevSecOps](https://docs.google.com/presentation/d/1W5YzpX-ZLk46rP72BheDbAgdK2flSsfRQzetG4tbZgI/edit#slide=id.g25a3797646_0_2686)
 * [All 18F/TTS Past Project](https://airtable.com/shru3CtqBATnV6zDP/tblcaK7gQ9d62Ll1p)
