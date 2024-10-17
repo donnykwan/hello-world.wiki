@@ -15,7 +15,7 @@
 | RFQ |  | |
 | Acquisition | | |
 |Project Health| Every Thursday| [Doc](https://airtable.com/appsLLLryeqBK2V9d/shrmGNtY1gakJTWjs)|
-| Weekly Ship| Every Friday |  |
+| Weekly Ship| Every Friday |[Doc](https://docs.google.com/document/d/1QIUncSjxCPeW752oOYMltTbGoodhzrRekeA8C7bTR6w/edit)  |
 
 ## **Team Tool**
 | Tool| URL|
