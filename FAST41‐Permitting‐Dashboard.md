@@ -11,8 +11,6 @@
 | --- |---|---|
 | Kick-off| Internal |[Doc](https://docs.google.com/document/d/1I6p9w8ABuUTW22Vva5eZHwwmtrh-mT-HlVsZMbnykEk/edit#heading=h.e4cfheo1pabf) |
 |         | External |[Doc](https://docs.google.com/presentation/d/1iJLRQ_FPGgru2nQRA0mBJVbKeQtdyfADPOi4QJavtvk/edit#slide=id.gf5185da950_0_0) |
-| RFQ |  | |
-| Acquisition | | |
 |Project Health| Every Thursday (Jon)| [Doc](https://airtable.com/appsLLLryeqBK2V9d/shrmGNtY1gakJTWjs)|
 | Weekly Ship| Every Friday (Donny)|[Doc](https://docs.google.com/document/d/1QIUncSjxCPeW752oOYMltTbGoodhzrRekeA8C7bTR6w/edit)  |
 
