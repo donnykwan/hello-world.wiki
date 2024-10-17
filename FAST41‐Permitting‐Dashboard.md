@@ -4,18 +4,18 @@
 |Tock | [#2087 18F / FPISC / FAST41 Dashboard, <br> #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)|
 |Project Staffing| [Github Staffing](https://github.com/18F/staffing/issues/1036)|
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
-|Project Health| [Weekly](https://airtable.com/appsLLLryeqBK2V9d/shrmGNtY1gakJTWjs)|
 |18F CRT |  |
 |Burn Doc|  |
 
 ## **Milestones**
-| Deliverable | Description| Date |
+| Deliverable | Description| Doc URL|
 | --- |---|---|
 | Kick-off|Internal |[Doc](https://docs.google.com/document/d/1I6p9w8ABuUTW22Vva5eZHwwmtrh-mT-HlVsZMbnykEk/edit#heading=h.e4cfheo1pabf) |
 |         |Enxternal |[Doc](https://docs.google.com/presentation/d/1iJLRQ_FPGgru2nQRA0mBJVbKeQtdyfADPOi4QJavtvk/edit#slide=id.gf5185da950_0_0) |
 | RFQ |  | |
 | Acquisition | | |
-| Weekly Ship|    |
+|Project Health|Every Thursday| [Doc] (https://airtable.com/appsLLLryeqBK2V9d/shrmGNtY1gakJTWjs)|
+| Weekly Ship| Every Friday |  |
 
 ## **Team Tool**
 | Tool| URL|
