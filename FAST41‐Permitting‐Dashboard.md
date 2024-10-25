@@ -27,6 +27,7 @@
 |Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
 |Acquisition Question| [Internal](https://docs.google.com/document/d/1BObJLc648FCtJwVKj74t0zovv6oW87N37NhhQk81gAM/edit#heading=h.glsb0qzemq8q)| 
 |Support for Project Team|[Doc](https://docs.google.com/document/d/1RZ4x_Z-MhhOEgTTLvmfgcAXLypb2Wewqn9cbhlaBuBc/edit#heading=h.lidsxg1o5b6l)|
+|Mural Room| [Mural](https://app.mural.co/t/gsa6/r/1729874191163672)|
 |Project Timeline| |
 |Persona| |
 
