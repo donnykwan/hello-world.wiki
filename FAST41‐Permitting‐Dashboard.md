@@ -1,7 +1,7 @@
 ## **Tock & Staffing**
 | Project  | Remarks|
 | --- |---|
-|Tock | [#2087 18F / FPISC / FAST41 Dashboard, <br> #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)<br> 80% of 40 Hrs <br> AWS 80% of 36 or 44 hours|
+|Tock | [#2087 18F / FPISC / FAST41 Dashboard, <br> #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)<br> 80% of 40 Hrs <br> AWS 80% of 36 or 44 hours=29 or 36 hours|
 |Project Staffing| [Github Staffing](https://github.com/18F/staffing/issues/1036)|
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
 |Burn Doc|  |
