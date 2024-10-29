@@ -20,6 +20,7 @@
 |Team Doc Folder| [G Drive](https://drive.google.com/drive/folders/1j7aPGR5OhB3bzZJOLJwwVA4zNSi7DTBy?usp=drive_link)|
 |Running Notes| [Doc](https://docs.google.com/document/d/1v1JO0NJDlY_oB7TwSfE83mLtebH9E30jUbcoCZaQxkM/edit#heading=h.f0k3ax4x4guc) |
 |User Research Plan| [Doc](https://docs.google.com/document/d/1bmEckGFzu4DKIHS4kS6MKwFsmnpSmR19mKo3qhf6kUM/edit?tab=t.0)|
+|Research Notes|[Doc](https://docs.google.com/document/d/1Jx9GZ4YGHfj0l6U_siQLRhDR9_iga6aRmFGIrmXgU5s/edit?tab=t.0#heading=h.enhyzcb5tneb)|
 |What is FAST 41?| [Fact Sheet](https://www.permits.performance.gov/documentation/fast-41-fact-sheet) <br>[QUICK GUIDE for PRACTITIONERS](https://www.permits.performance.gov/sites/permits.dot.gov/files/2020-08/FAST41-Practitioners%20QuickGuide.pdf) <br> [US Code--the law](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter55/subchapter4&edition=prelim)|
 |Project Repro | [Internal](https://docs.google.com/document/d/1AXQIe0jdgriqFPoZjAYs0Z3RfLBy5eLuMySh_maSRps/edit) |
 |Project Qualifying|[Doc](https://docs.google.com/document/d/1Do4drxAc0OpOTtQvifZlqUSY4B_FGlc__9u5qGkBlHE/edit#heading=h.49b4vwv6taj4)|
