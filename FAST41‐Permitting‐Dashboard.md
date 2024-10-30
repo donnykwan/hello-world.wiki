@@ -33,7 +33,7 @@
 |Support for Project Team|[Doc](https://docs.google.com/document/d/1RZ4x_Z-MhhOEgTTLvmfgcAXLypb2Wewqn9cbhlaBuBc/edit#heading=h.lidsxg1o5b6l)|
 |Mural Room| [Mural](https://app.mural.co/t/gsa6/r/1729874191163672)|
 |Project Timeline| |
-|Persona| |
+|Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
 
  
 
