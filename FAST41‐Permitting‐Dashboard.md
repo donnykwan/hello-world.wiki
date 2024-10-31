@@ -4,6 +4,9 @@
 |Tock | [#2087 18F / FPISC / FAST41 Dashboard, <br> #2088 18F Engagement Support / FPISC / FAST41 Dashboard ](https://tock.18f.gov)<br> 80% of 40 Hrs <br> AWS 80% of 36 or 44 hours=29 or 36 hours|
 |Project Staffing| [Github Staffing](https://github.com/18F/staffing/issues/1036)|
 |Account Manager Dashboard| [Airtable record](https://airtable.com/appsLLLryeqBK2V9d/tblRHYBJtIZOxImMd/viwr9Vqp6pCYdxOEb/reccMsasA8sL7XrGr?blocks=hide)|
+|Project Repro | [Internal](https://docs.google.com/document/d/1AXQIe0jdgriqFPoZjAYs0Z3RfLBy5eLuMySh_maSRps/edit) |
+|Project Qualifying|[Doc](https://docs.google.com/document/d/1Do4drxAc0OpOTtQvifZlqUSY4B_FGlc__9u5qGkBlHE/edit#heading=h.49b4vwv6taj4)|
+|Project Proposal|[Doc](https://docs.google.com/document/d/1ms-57BU2OE9GWDdP78IhBIwxWKG4zPm8YNmeKpLBAu8/edit#heading=h.76zf6g36e0b6)|
 |Burn Doc|  |
 
 ## **Milestones**
@@ -23,17 +26,14 @@
 |Research Notes|[Doc](https://docs.google.com/document/d/1Jx9GZ4YGHfj0l6U_siQLRhDR9_iga6aRmFGIrmXgU5s/edit?tab=t.0#heading=h.enhyzcb5tneb)|
 |Technical Research Plan|[Doc](https://docs.google.com/document/d/1dwZl63CmvtOZO-l55FMARcbIfWm3Ba1UIgYNj6LxuVA/edit?tab=t.0)|
 |Dashboard task flow|[Figma](https://www.figma.com/board/EqZ86WKDuy5999t5pqSp28/Notes%2Fsketches?node-id=37-1750&node-type=shape_with_text&t=4Cgr94KAlMWJGfo7-0)|
+|Mural Room| [Mural](https://app.mural.co/t/gsa6/r/1729874191163672)|
+|Project Timeline| |
+|Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
 |What is FAST 41?| [Fact Sheet](https://www.permits.performance.gov/documentation/fast-41-fact-sheet) <br>[QUICK GUIDE for PRACTITIONERS](https://www.permits.performance.gov/sites/permits.dot.gov/files/2020-08/FAST41-Practitioners%20QuickGuide.pdf) <br> [US Code--the law](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter55/subchapter4&edition=prelim)|
-|Project Repro | [Internal](https://docs.google.com/document/d/1AXQIe0jdgriqFPoZjAYs0Z3RfLBy5eLuMySh_maSRps/edit) |
-|Project Qualifying|[Doc](https://docs.google.com/document/d/1Do4drxAc0OpOTtQvifZlqUSY4B_FGlc__9u5qGkBlHE/edit#heading=h.49b4vwv6taj4)|
-|Project Proposal|[Doc](https://docs.google.com/document/d/1ms-57BU2OE9GWDdP78IhBIwxWKG4zPm8YNmeKpLBAu8/edit#heading=h.76zf6g36e0b6)|
 |Team Bios|[Doc](https://docs.google.com/document/d/1QHIpAGnfaS_B2zb9A4T5CQTsFA0jEeA_yrQsCEQLFiU/edit)|
 |Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
 |Acquisition Question| [Internal](https://docs.google.com/document/d/1BObJLc648FCtJwVKj74t0zovv6oW87N37NhhQk81gAM/edit#heading=h.glsb0qzemq8q)| 
 |Support for Project Team|[Doc](https://docs.google.com/document/d/1RZ4x_Z-MhhOEgTTLvmfgcAXLypb2Wewqn9cbhlaBuBc/edit#heading=h.lidsxg1o5b6l)|
-|Mural Room| [Mural](https://app.mural.co/t/gsa6/r/1729874191163672)|
-|Project Timeline| |
-|Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
 
  
 
