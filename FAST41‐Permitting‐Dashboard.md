@@ -8,6 +8,7 @@
 |Project Qualifying|[Doc](https://docs.google.com/document/d/1Do4drxAc0OpOTtQvifZlqUSY4B_FGlc__9u5qGkBlHE/edit#heading=h.49b4vwv6taj4)|
 |Project Proposal|[Doc](https://docs.google.com/document/d/1ms-57BU2OE9GWDdP78IhBIwxWKG4zPm8YNmeKpLBAu8/edit#heading=h.76zf6g36e0b6)|
 |Burn Doc|  |
+|Project Readme|[Doc](https://docs.google.com/document/d/1suBWDDOucMJyHcOYooOK9dMCOR7nvW28IR61jfLEHjg/edit?tab=t.0#heading=h.brug9e8ovw1y)|
 
 ## **Milestones**
 | Deliverable | Description| Doc URL|
