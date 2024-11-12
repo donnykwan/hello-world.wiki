@@ -29,7 +29,7 @@
 |Technical Research Plan|[Doc](https://docs.google.com/document/d/1dwZl63CmvtOZO-l55FMARcbIfWm3Ba1UIgYNj6LxuVA/edit?tab=t.0)|
 |Dashboard task flow|[Figma](https://www.figma.com/board/EqZ86WKDuy5999t5pqSp28/Notes%2Fsketches?node-id=37-1750&node-type=shape_with_text&t=4Cgr94KAlMWJGfo7-0)|
 |Mural Room| [Mural](https://app.mural.co/t/gsa6/r/1729874191163672)|
-|Project Timeline| |
+|Project Timeline| [Discovery](https://docs.google.com/presentation/d/1huQvKeWcEo0jYzLBUrxRcYCee8oWBy6PCCG50eWQ_-o/edit#slide=id.g312f42eca5c_1_1014) |
 |Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
 |What is FAST 41?| [Fact Sheet](https://www.permits.performance.gov/documentation/fast-41-fact-sheet) <br>[QUICK GUIDE for PRACTITIONERS](https://www.permits.performance.gov/sites/permits.dot.gov/files/2020-08/FAST41-Practitioners%20QuickGuide.pdf) <br> [US Code--the law](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter55/subchapter4&edition=prelim)|
 |Team Bios|[Doc](https://docs.google.com/document/d/1QHIpAGnfaS_B2zb9A4T5CQTsFA0jEeA_yrQsCEQLFiU/edit)|
