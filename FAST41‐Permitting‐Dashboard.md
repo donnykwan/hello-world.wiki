@@ -17,6 +17,7 @@
 |         | External |[Doc](https://docs.google.com/presentation/d/1iJLRQ_FPGgru2nQRA0mBJVbKeQtdyfADPOi4QJavtvk/edit#slide=id.gf5185da950_0_0) |
 |Project Health| Every Thursday (Jon)| [Doc](https://airtable.com/appsLLLryeqBK2V9d/shrmGNtY1gakJTWjs) <br> [Form](https://docs.google.com/forms/d/1Q82xTJuup0-tBByje3vb5chHK2x-KSdoCa-xijZDZSI/edit)|
 | Weekly Ship| Every Friday (Donny)|[Doc](https://docs.google.com/document/d/1QIUncSjxCPeW752oOYMltTbGoodhzrRekeA8C7bTR6w/edit)  |
+| Nov 2024| Discovery Roadmap for Executives | [Doc](https://docs.google.com/presentation/d/1huQvKeWcEo0jYzLBUrxRcYCee8oWBy6PCCG50eWQ_-o/edit#slide=id.g311dccd3255_0_0)|
 |Dec 2024|Initial Findings & Recommendations | [Doc](https://docs.google.com/presentation/d/16RtzitEP8ugyLS6DnsLYRoxH436GyNeMAtHW36WpEj4/edit#slide=id.g311dccd3255_0_0)|
 
 ## **Team Tool**
