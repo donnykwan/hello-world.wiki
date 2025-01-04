@@ -38,7 +38,7 @@
 |Project Timeline| [Discovery](https://docs.google.com/presentation/d/1huQvKeWcEo0jYzLBUrxRcYCee8oWBy6PCCG50eWQ_-o/edit#slide=id.g312f42eca5c_1_1014)|
 |Risk Tracker|[Risks](https://docs.google.com/spreadsheets/d/1MmPY1tnhskk6kaP47xkMzioTNuAPi4FcCaSEbVfNCkc/edit?gid=0#gid=0)|
 |Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
-|What is FAST 41?| [Fact Sheet](https://www.permits.performance.gov/documentation/fast-41-fact-sheet) <br>[QUICK GUIDE for PRACTITIONERS](https://www.permits.performance.gov/sites/permits.dot.gov/files/2020-08/FAST41-Practitioners%20QuickGuide.pdf) <br> [US Code--the law](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter55/subchapter4&edition=prelim)|
+|What is FAST 41?| [Fact Sheet](https://www.permits.performance.gov/documentation/fast-41-fact-sheet) <br>[QUICK GUIDE for PRACTITIONERS](https://www.permits.performance.gov/sites/permits.dot.gov/files/2020-08/FAST41-Practitioners%20QuickGuide.pdf) <br> [US Code--the law](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter55/subchapter4&edition=prelim) <br>[Summary](https://docs.google.com/presentation/d/1_01ElRS8DeJpr6PISZRc-yK-W-Gx0PcWm3W5I4NqueI/edit#slide=id.g30d9db2c079_0_944)|
 |Team Bios|[Doc](https://docs.google.com/document/d/1QHIpAGnfaS_B2zb9A4T5CQTsFA0jEeA_yrQsCEQLFiU/edit)|
 |Team Charter| [Doc](https://docs.google.com/document/d/1AmbrKugAacNiwQREZnR0sUHxgsRvIlFMmbIPI92lENw/edit) |
 |Acquisition Question| [Internal](https://docs.google.com/document/d/1BObJLc648FCtJwVKj74t0zovv6oW87N37NhhQk81gAM/edit#heading=h.glsb0qzemq8q)| 
