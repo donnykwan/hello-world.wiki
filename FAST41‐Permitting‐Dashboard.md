@@ -60,3 +60,4 @@
 |Federal Permitting Council Org Chart|[URL1](https://docs.google.com/presentation/d/1HmqeNKZt31l2ef_4UYlwtbe_8lpmTVikRAC8ibABdIU/edit#slide=id.g30e0061f9d2_0_134) |
 |Expediting permitting within the current digital landscape| [CEQ Path Analysis](https://docs.google.com/document/d/1dFBJr7Bx4H37x39rj60tHLsFA--W7SgjamOD9WjwR_U/edit)|
 |Data Management Guide for FAST-41| [Data Management Guide](https://drive.google.com/file/d/1fFfEzlias-HJYMSisNOMPWE5JIZyEXyV/view)| 
+|Federal Website Standard|[URL](https://standards.digital.gov/)|
