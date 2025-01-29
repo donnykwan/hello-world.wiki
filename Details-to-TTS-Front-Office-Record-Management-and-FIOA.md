@@ -1,1 +1,1 @@
-https://github.com/donnykwan/hello-world/wiki/Details-to-TTS-Front-Office-(Record-Management-and-FIOA)
+ https://drive.google.com/drive/u/0/folders/1DqvDrr39aqrM5SsEYRNOiCNgS0j4sXQp
