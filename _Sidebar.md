@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/donnykwan/hello-world/wiki)
 * [FAST41-Permitting-Dashboard](https://github.com/donnykwan/hello-world/wiki/FAST41%E2%80%90Permitting%E2%80%90Dashboard)
-* [Details to TTS Front Office](https://github.com/donnykwan/hello-world/wiki/Details-to-TTS-Front-Office-Record-Management-and-FIOA)
+* [Detail to TTS Front Office](https://github.com/donnykwan/hello-world/wiki/Details-to-TTS-Front-Office-Record-Management-and-FIOA)
 * [DoJ CRT (Civil Rights) ICM: E&I](https://github.com/donnykwan/hello-world/wiki/DoJ--Civil-Rights-(CRT)-Division-Integrated-Case-Management--(ICM)) 
 * [VA OCTO Medical Travel Reimbursement: PA](https://github.com/donnykwan/hello-world/wiki/VA-OCTO-Medial-Travel-Reimbursement-Path-Analysis)
 * [DoD J4 Joint Logistics Data Strategy:PA](https://github.com/donnykwan/hello-world/wiki/DoD-J4-Logistics-Data-Strategy:-PA)
