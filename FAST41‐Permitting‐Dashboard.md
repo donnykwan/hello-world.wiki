@@ -34,7 +34,7 @@
 |Research Notes|[Doc](https://docs.google.com/document/d/1Jx9GZ4YGHfj0l6U_siQLRhDR9_iga6aRmFGIrmXgU5s/edit?tab=t.0#heading=h.enhyzcb5tneb)|
 |Technical Stacks Selection Doc|[Doc](https://docs.google.com/document/d/17wX0HJgSN8_Mll8x73m4j-Z3WvpNLfOKNskdCb0x51w/edit?tab=t.0)|
 |Technical Research Plan|[Doc](https://docs.google.com/document/d/1dwZl63CmvtOZO-l55FMARcbIfWm3Ba1UIgYNj6LxuVA/edit?tab=t.0)|
-|Dashboard task flow|[Figma](https://www.figma.com/board/EqZ86WKDuy5999t5pqSp28/Notes%2Fsketches?node-id=37-1750&node-type=shape_with_text&t=4Cgr94KAlMWJGfo7-0)|
+|Dashboard task flow|[Figma](https://www.figma.com/board/EqZ86WKDuy5999t5pqSp28/Notes%2Fsketches?node-id=37-1750&node-type=shape_with_text&t=4Cgr94KAlMWJGfo7-0) <br> [FIN flow](https://www.figma.com/board/QdVZoqIqn9LloDEeRXtzNM/Permitting-Dashboard-flows-and-maps?node-id=0-1&p=f&t=vuo2pVilKtXhfVDD-0)|
 |Mural PDF| [Exported](https://drive.google.com/drive/folders/1CROUZGVSVDpt-rbJEtSKDFdzy1tALrw-)|
 |UI Design Review |[URO](https://docs.google.com/presentation/d/1I8ng3BonTB0xIspAMZmSNQI7UuaXc-wyfsSfXkI9iVg/edit#slide=id.g31fc6730f61_0_56)|
 |Project Timeline| [Discovery](https://docs.google.com/presentation/d/1huQvKeWcEo0jYzLBUrxRcYCee8oWBy6PCCG50eWQ_-o/edit#slide=id.g312f42eca5c_1_1014)|
