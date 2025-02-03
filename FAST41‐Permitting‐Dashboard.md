@@ -64,3 +64,4 @@
 |Data Management Guide for FAST-41| [Data Management Guide](https://drive.google.com/file/d/1fFfEzlias-HJYMSisNOMPWE5JIZyEXyV/view)| 
 |Federal Website Standard|[URL](https://standards.digital.gov/)|
 |Federal Permitting Council Visual Brand Guide|[URL](https://drive.google.com/drive/folders/1Dplytkijf-912-5w_wXDR_TRT1UL1Wib)|
+|FPC Quarterly Report|[Sample](https://www.permitting.gov/sites/default/files/2025-01/Permitting-Council_FY24Q4-Quarterly-Performance-Report_Signed_508.pdf)|
