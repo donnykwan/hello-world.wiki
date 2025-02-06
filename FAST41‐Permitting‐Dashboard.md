@@ -31,7 +31,7 @@
 |Meeting with Cloud.gov team|[Pain Points/Needs](https://docs.google.com/presentation/d/1zfnh6sUMvZ-Uv2xYnnXRn-mcSi-OHn-lueerQ_hqVy0/edit#slide=id.g30d9db2c079_0_944)|
 |User Research Plan| [Plan](https://docs.google.com/document/d/1bmEckGFzu4DKIHS4kS6MKwFsmnpSmR19mKo3qhf6kUM/edit?tab=t.0)|
 |User Interview Guide |[Guide](https://docs.google.com/document/d/1tcKKIA7Yv8PXTizl8alSFQOKX0j7VUgoKXWW4HzxdoM/edit?tab=t.0#heading=h.fpnu1cj6nkcs)|
-|Research Notes|[Doc](https://docs.google.com/document/d/1Jx9GZ4YGHfj0l6U_siQLRhDR9_iga6aRmFGIrmXgU5s/edit?tab=t.0#heading=h.enhyzcb5tneb)|
+|Research Notes <br> Findings|[Doc](https://docs.google.com/document/d/1Jx9GZ4YGHfj0l6U_siQLRhDR9_iga6aRmFGIrmXgU5s/edit?tab=t.0#heading=h.enhyzcb5tneb) <br>[Doc](https://docs.google.com/presentation/d/15y29UipalaagKxgSS8Cm601jXWkDdbBenmDFNpcQq4k/edit#slide=id.g32ff05f9f93_0_299)|
 |Technical Stacks Selection Doc|[Doc](https://docs.google.com/document/d/17wX0HJgSN8_Mll8x73m4j-Z3WvpNLfOKNskdCb0x51w/edit?tab=t.0)|
 |Technical Research Plan|[Doc](https://docs.google.com/document/d/1dwZl63CmvtOZO-l55FMARcbIfWm3Ba1UIgYNj6LxuVA/edit?tab=t.0)|
 |Dashboard task flow|[Figma](https://www.figma.com/board/EqZ86WKDuy5999t5pqSp28/Notes%2Fsketches?node-id=37-1750&node-type=shape_with_text&t=4Cgr94KAlMWJGfo7-0) <br> [FIN flow](https://www.figma.com/board/QdVZoqIqn9LloDEeRXtzNM/Permitting-Dashboard-flows-and-maps?node-id=0-1&p=f&t=vuo2pVilKtXhfVDD-0)|
