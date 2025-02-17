@@ -53,7 +53,7 @@
 ## **Product Manager Tool**
 | Item| Description|
 | --- |---|
-| PM Working Deck|   |
+| PM Working Deck|  [Draft SD](https://docs.google.com/document/d/1An6lTY_UheDVWUacOmPgFnnxOznHqxJczqaIxo0ngNo/edit?tab=t.0#heading=h.ormk2d8ur08o) |
 | Stakeholders|   |
 
 
