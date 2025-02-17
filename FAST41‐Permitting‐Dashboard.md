@@ -38,7 +38,7 @@
 |FAST-41  Performance Metrics |[G Sheet](https://docs.google.com/spreadsheets/d/1xUpImdrrp2t1h6sXqJt93SfYjiwq4Kz-tx06SbuqZUo/edit?gid=0#gid=0)|
 |Use Cases |[Figjam](https://docs.google.com/spreadsheets/d/1xUpImdrrp2t1h6sXqJt93SfYjiwq4Kz-tx06SbuqZUo/edit?gid=0#gid=0)|
 |Mural PDF| [Exported](https://drive.google.com/drive/folders/1CROUZGVSVDpt-rbJEtSKDFdzy1tALrw-)|
-|UI Design Review |[URO](https://docs.google.com/presentation/d/1I8ng3BonTB0xIspAMZmSNQI7UuaXc-wyfsSfXkI9iVg/edit#slide=id.g31fc6730f61_0_56)|
+|UI Design Review |[URL](https://docs.google.com/presentation/d/1I8ng3BonTB0xIspAMZmSNQI7UuaXc-wyfsSfXkI9iVg/edit#slide=id.g31fc6730f61_0_56)|
 |Project Timeline| [Discovery](https://docs.google.com/presentation/d/1huQvKeWcEo0jYzLBUrxRcYCee8oWBy6PCCG50eWQ_-o/edit#slide=id.g312f42eca5c_1_1014)|
 |Risk Tracker|[Risks](https://docs.google.com/spreadsheets/d/1MmPY1tnhskk6kaP47xkMzioTNuAPi4FcCaSEbVfNCkc/edit?gid=0#gid=0)|
 |Persona|[Mural](https://app.mural.co/t/gsa6/m/gsa6/1730217208905/ef76a9ee599d5ace77116dd4a13db68dea239de4) |
